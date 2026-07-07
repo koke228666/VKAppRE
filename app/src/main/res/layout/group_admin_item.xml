@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="11.0dp" android:layout_marginRight="10.0dp" android:src="@drawable/ic_group_blacklist" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    <TextView android:textSize="18.0dp" android:textColor="#000" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9.0dp" android:layout_marginRight="10.0dp" android:text="Title" android:singleLine="true" android:layout_toRightOf="@id/icon" />
+    <TextView android:textSize="14.0dp" android:textColor="#78000000" android:id="@id/subtitle" android:paddingBottom="13.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:text="Subitle" android:layout_below="@id/title" android:layout_alignLeft="@id/title" />
+    <com.vkontakte.android.ui.HighlightView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignBottom="@id/subtitle" android:layout_alignParentTop="true" />
+</RelativeLayout>

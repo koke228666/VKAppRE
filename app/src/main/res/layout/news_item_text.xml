@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:vk="http://schemas.android.com/apk/res/com.vkontakte.android">
+    <com.vkontakte.android.ui.LinkedTextView android:textSize="14.0dp" android:textColor="@color/main_text" android:textColorHighlight="#802b587a" android:textColorLink="#2b587a" android:linksClickable="false" android:id="@id/post_view" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:paddingBottom="8.0dp" android:duplicateParentState="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="post text" />
+</FrameLayout>

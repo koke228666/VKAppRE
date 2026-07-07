@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.vkontakte.android.ui.AlbumScrollView android:id="@id/audio_player_cover_scroll" android:scrollbars="none" android:fadingEdge="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.vkontakte.android.ui.AudioSquareImageView android:id="@id/audio_player_cover" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="#00808080" android:scaleType="centerCrop" />
+        <TextView android:textSize="17.0dp" android:textColor="#bbffffff" android:id="@id/audio_player_lyrics" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TextView" />
+    </LinearLayout>
+</com.vkontakte.android.ui.AlbumScrollView>

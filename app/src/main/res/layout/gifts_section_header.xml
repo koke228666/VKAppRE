@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="56.0dp" android:minHeight="56.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0dp" android:textColor="#444444" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:text="test" android:layout_toLeftOf="@id/action" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <TextView android:textSize="13.0dp" android:textColor="#ffffff" android:id="@id/action" android:background="@drawable/btn_small_light_blue_flat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginRight="15.0dp" android:text="@string/show_all_gifts" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:textAllCaps="true" />
+</RelativeLayout>

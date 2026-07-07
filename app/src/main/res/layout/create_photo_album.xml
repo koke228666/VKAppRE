@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.vkontakte.android.ui.NonFocusingScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="16.0dp" android:paddingTop="7.5dp" android:paddingRight="16.0dp" android:paddingBottom="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <EditText android:id="@id/create_album_title" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:paddingBottom="12.5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:hint="@string/create_album_title" android:ems="10" android:inputType="textMultiLine">
+            <requestFocus />
+        </EditText>
+        <EditText android:id="@id/create_album_descr" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:paddingBottom="12.5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/create_album_description" android:ems="10" android:inputType="textMultiLine" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/page_privacy_wrap" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="17.0dp">
+            <TextView android:textSize="14.0dp" android:textColor="@android:color/primary_text_light" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/create_album_privacy" />
+            <Spinner android:id="@id/create_album_privacy" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginBottom="17.0dp" android:layout_weight="1.0" />
+            <TextView android:textSize="14.0dp" android:textColor="@android:color/primary_text_light" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/create_album_privacy_comments" />
+            <Spinner android:id="@id/create_album_privacy_comments" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/community_privacy_wrap" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="17.0dp">
+            <CheckedTextView android:enabled="true" android:textSize="17.0dp" android:textColor="@android:color/primary_text_light" android:gravity="center_vertical" android:id="@id/photo_album_community_privacy" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="14.0dp" android:text="@string/photo_album_community_privacy" android:drawableLeft="?android:listChoiceIndicatorMultiple" android:drawablePadding="5.0dp" />
+            <CheckedTextView android:enabled="true" android:textSize="17.0dp" android:textColor="@android:color/primary_text_light" android:gravity="center_vertical" android:id="@id/photo_album_community_privacy_comment" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/photo_album_community_privacy_comment" android:drawableLeft="?android:listChoiceIndicatorMultiple" android:drawablePadding="5.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</com.vkontakte.android.ui.NonFocusingScrollView>

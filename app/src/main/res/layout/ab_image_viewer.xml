@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/bg_actionbar_gradient" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_back" android:background="@drawable/btn_actionbar_gradient" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/ic_ab_back_holo_dark_am" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/ic_ab_app" />
+        <TextView android:gravity="left|center" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="2.0dp" android:layout_marginRight="5.0dp" style="@style/GradientActionBarTitleStyle" />
+    </LinearLayout>
+    <Button android:textSize="14.0sp" android:textStyle="bold" android:textColor="#80c8ff" android:ellipsize="marquee" android:layout_gravity="right|center" android:id="@id/button_done" android:background="@drawable/btn_actionbar_gradient" android:paddingLeft="5.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/done_cap" android:maxLines="1" android:drawableLeft="@drawable/ic_photoeditor_done" android:textAllCaps="true" />
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/msg_fwd_wrap" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/msg_fwd_level" android:layout_alignParentTop="true">
+        <ImageView android:id="@id/msg_fwd_photo" android:layout_width="42.0dp" android:layout_height="42.0dp" android:src="@drawable/photo_loading" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+        <TextView android:textSize="16.0dp" android:textColor="#000" android:id="@id/msg_fwd_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="1.0dp" android:text="User Name" android:layout_toRightOf="@id/msg_fwd_photo" android:layout_alignParentTop="true" />
+        <TextView android:textSize="16.0dp" android:textColor="@color/hint" android:id="@id/msg_fwd_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="today at 12:34" android:layout_toRightOf="@id/msg_fwd_photo" android:layout_below="@id/msg_fwd_name" />
+    </RelativeLayout>
+    <com.vkontakte.android.ui.CorrectlyMeasuringTextView android:textSize="16.0dp" android:textColor="#000" android:id="@id/msg_text" android:paddingLeft="2.0dp" android:paddingTop="2.0dp" android:paddingRight="7.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TextViewf" android:layout_toRightOf="@id/msg_fwd_level" android:layout_below="@id/msg_fwd_wrap" />
+    <com.vkontakte.android.ui.FlowLayout android:id="@id/msg_attachments" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-10.0dp" android:layout_toRightOf="@id/msg_fwd_level" android:layout_below="@id/msg_text" />
+    <com.vkontakte.android.ui.FwdMessageLevelView android:id="@id/msg_fwd_level" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:layout_alignBottom="@id/msg_attachments" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+</merge>

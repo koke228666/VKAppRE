@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/cards_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/poll_edit_scroll" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:background="@drawable/bg_post" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <EditText android:textSize="18.0dp" android:textColor="#000" android:textColorHint="#b8b8b8" android:gravity="center_vertical" android:id="@id/poll_question" android:background="@null" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48.0dp" android:hint="@string/poll_question_placeholder" android:inputType="textCapSentences|textMultiLine" />
+        </FrameLayout>
+        <TextView android:textSize="14.0dp" android:textStyle="bold" android:textColor="#858585" android:id="@id/textView1" android:paddingLeft="17.0dp" android:paddingTop="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/poll_options_header" android:textAllCaps="true" />
+        <LinearLayout android:orientation="vertical" android:id="@id/poll_options_container" android:background="@drawable/bg_post" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="18.0dp" android:textColor="#338cc9" android:gravity="center" android:id="@id/poll_option_add" android:background="@drawable/highlight" android:layout_width="match_parent" android:layout_height="48.0dp" android:text="@string/poll_add_option" />
+        </LinearLayout>
+        <TextView android:textSize="14.0dp" android:textStyle="bold" android:textColor="#858585" android:id="@id/poll_anonym_header" android:paddingLeft="17.0dp" android:paddingTop="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/poll_settings" android:textAllCaps="true" />
+        <LinearLayout android:gravity="center_vertical" android:id="@id/poll_anonym_wrap" android:background="@drawable/bg_post" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="18.0dp" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/textView2" android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="48.0dp" android:text="@string/poll_anonym" android:singleLine="true" android:layout_weight="1.0" />
+            <include android:id="@id/poll_anonym_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" layout="@layout/sliding_switch" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

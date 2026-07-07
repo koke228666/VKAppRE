@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="hlv_absHListViewStyle" format="reference" />
+    <attr name="hlv_expandableListViewStyle" format="reference" />
+    <attr name="hlv_listPreferredItemWidth" format="dimension" />
+    <attr name="hlv_listViewStyle" format="reference" />
+    <attr name="orientation">
+        <enum name="horizontal" value="0" />
+        <enum name="vertical" value="1" />
+    </attr>
+    <attr name="ptrHeaderStyle" format="reference" />
+    <attr name="hlv_stackFromRight" format="boolean" />
+    <attr name="hlv_transcriptMode">
+        <enum name="disabled" value="0" />
+        <enum name="normal" value="1" />
+        <enum name="alwaysScroll" value="2" />
+    </attr>
+    <attr name="max_width" format="dimension" />
+    <attr name="max_height" format="dimension" />
+    <attr name="hlv_indicatorGravity">
+        <flag name="top" value="0x30" />
+        <flag name="bottom" value="0x50" />
+        <flag name="left" value="0x3" />
+        <flag name="right" value="0x5" />
+        <flag name="center_vertical" value="0x10" />
+        <flag name="fill_vertical" value="0x70" />
+        <flag name="center_horizontal" value="0x1" />
+        <flag name="fill_horizontal" value="0x7" />
+        <flag name="center" value="0x11" />
+        <flag name="fill" value="0x77" />
+        <flag name="clip_vertical" value="0x80" />
+        <flag name="clip_horizontal" value="0x8" />
+        <flag name="start" value="0x800003" />
+        <flag name="end" value="0x800005" />
+    </attr>
+    <attr name="hlv_childIndicatorGravity">
+        <flag name="top" value="0x30" />
+        <flag name="bottom" value="0x50" />
+        <flag name="left" value="0x3" />
+        <flag name="right" value="0x5" />
+        <flag name="center_vertical" value="0x10" />
+        <flag name="fill_vertical" value="0x70" />
+        <flag name="center_horizontal" value="0x1" />
+        <flag name="fill_horizontal" value="0x7" />
+        <flag name="center" value="0x11" />
+        <flag name="fill" value="0x77" />
+        <flag name="clip_vertical" value="0x80" />
+        <flag name="clip_horizontal" value="0x8" />
+        <flag name="start" value="0x800003" />
+        <flag name="end" value="0x800005" />
+    </attr>
+    <attr name="hlv_childDivider" format="color|reference" />
+    <attr name="hlv_groupIndicator" format="reference" />
+    <attr name="hlv_childIndicator" format="reference" />
+    <attr name="hlv_indicatorPaddingLeft" format="dimension" />
+    <attr name="hlv_indicatorPaddingTop" format="dimension" />
+    <attr name="hlv_childIndicatorPaddingLeft" format="dimension" />
+    <attr name="hlv_childIndicatorPaddingTop" format="dimension" />
+    <attr name="foreground" format="color|reference" />
+    <attr name="hlv_dividerWidth" format="dimension" />
+    <attr name="hlv_headerDividersEnabled" format="boolean" />
+    <attr name="hlv_footerDividersEnabled" format="boolean" />
+    <attr name="hlv_overScrollHeader" format="color|reference" />
+    <attr name="hlv_overScrollFooter" format="color|reference" />
+    <attr name="hlv_measureWithChild" format="integer" />
+    <attr name="overlay" format="reference" />
+    <attr name="padOverlay" format="boolean" />
+    <attr name="padAsBackground" format="boolean" />
+    <attr name="indicatorColor" format="color" />
+    <attr name="underlineColor" format="color" />
+    <attr name="dividerColor" format="color" />
+    <attr name="indicatorHeight" format="dimension" />
+    <attr name="underlineHeight" format="dimension" />
+    <attr name="dividerPadding" format="dimension" />
+    <attr name="tabPaddingLeftRight" format="dimension" />
+    <attr name="scrollOffset" format="dimension" />
+    <attr name="tabBackground" format="reference" />
+    <attr name="shouldExpand" format="boolean" />
+    <attr name="textAllCaps" format="boolean" />
+    <attr name="pgvHeight" format="dimension|reference" />
+    <attr name="ptrHeaderBackground" format="color|reference" />
+    <attr name="ptrHeaderHeight" format="dimension|reference" />
+    <attr name="ptrHeaderTitleTextAppearance" format="reference" />
+    <attr name="ptrProgressBarColor" format="color|reference" />
+    <attr name="ptrProgressBarStyle">
+        <flag name="inside" value="0x0" />
+        <flag name="outside" value="0x1" />
+    </attr>
+    <attr name="ptrProgressBarHeight" format="dimension|reference" />
+    <attr name="ptrPullText" format="string|reference" />
+    <attr name="ptrRefreshingText" format="string|reference" />
+    <attr name="ptrReleaseText" format="string|reference" />
+    <attr name="ptrSmoothProgressBarStyle" format="reference" />
+    <attr name="ptrViewDelegateClass" format="string|reference" />
+    <attr name="cornerRadius" format="dimension" />
+    <attr name="handle" format="reference" />
+    <attr name="content" format="reference" />
+    <attr name="bottomOffset" format="dimension" />
+    <attr name="topOffset" format="dimension" />
+    <attr name="allowSingleTap" format="boolean" />
+    <attr name="animateOnClick" format="boolean" />
+    <attr name="spbStyle" format="reference" />
+    <attr name="spb_color" format="color" />
+    <attr name="spb_stroke_width" format="dimension" />
+    <attr name="spb_stroke_separator_length" format="dimension" />
+    <attr name="spb_sections_count" format="integer" />
+    <attr name="spb_speed" format="float" />
+    <attr name="spb_progressiveStart_speed" format="float" />
+    <attr name="spb_progressiveStop_speed" format="float" />
+    <attr name="spb_interpolator">
+        <enum name="spb_interpolator_accelerate" value="0" />
+        <enum name="spb_interpolator_linear" value="1" />
+        <enum name="spb_interpolator_acceleratedecelerate" value="2" />
+        <enum name="spb_interpolator_decelerate" value="3" />
+    </attr>
+    <attr name="spb_reversed" format="boolean" />
+    <attr name="spb_mirror_mode" format="boolean" />
+    <attr name="spb_colors" format="reference" />
+    <attr name="spb_progressiveStart_activated" format="boolean" />
+    <attr name="spb_background" format="reference" />
+    <attr name="spb_generate_background_with_colors" format="boolean" />
+    <attr name="spb_gradients" format="boolean" />
+    <attr name="shadowNormal" format="string" />
+    <attr name="shadowPressed" format="string" />
+    <attr name="shadowSelected" format="string" />
+    <attr name="shadowDisabled" format="string" />
+    <attr name="multi_select" format="boolean" />
+    <attr name="confirm_logout" format="boolean" />
+    <attr name="fetch_user_info" format="boolean" />
+    <attr name="login_text" format="string" />
+    <attr name="logout_text" format="string" />
+    <attr name="show_pictures" format="boolean" />
+    <attr name="extra_fields" format="string" />
+    <attr name="show_title_bar" format="boolean" />
+    <attr name="title_text" format="string" />
+    <attr name="done_button_text" format="string" />
+    <attr name="title_bar_background" format="reference" />
+    <attr name="done_button_background" format="reference" />
+    <attr name="radius_in_meters" format="integer" />
+    <attr name="results_limit" format="integer" />
+    <attr name="search_text" format="string" />
+    <attr name="show_search_box" format="boolean" />
+    <attr name="preset_size">
+        <enum name="normal" value="-3" />
+        <enum name="small" value="-2" />
+        <enum name="large" value="-4" />
+    </attr>
+    <attr name="is_cropped" format="boolean" />
+    <declare-styleable name="ProfileGiftsView">
+        <attr name="minHeight" format="dimension" />
+    </declare-styleable>
+    <declare-styleable name="OverlayView">
+        <attr name="overlay" />
+        <attr name="padOverlay" />
+        <attr name="padAsBg" />
+    </declare-styleable>
+    <declare-styleable name="ViewPagerExtensions">
+        <attr format="integer" name="fadeOutDelay" />
+        <attr format="integer" name="fadeOutDuration" />
+        <attr format="color" name="textColorSelected" />
+        <attr format="color" name="lineColor" />
+        <attr format="color" name="lineColorSelected" />
+        <attr format="dimension" name="lineHeight" />
+        <attr format="dimension" name="lineHeightSelected" />
+        <attr name="dividerColor" />
+        <attr format="dimension" name="dividerMarginTop" />
+        <attr format="dimension" name="dividerMarginBottom" />
+        <attr format="reference" name="dividerDrawable" />
+    </declare-styleable>
+    <declare-styleable name="SlidingDrawer">
+        <attr name="handle" />
+        <attr name="content" />
+        <attr name="orientation">
+        </attr>
+        <attr name="bottomOffset" />
+        <attr name="topOffset" />
+        <attr name="allowSingleTap" />
+        <attr name="animateOnClick" />
+    </declare-styleable>
+    <declare-styleable name="RoundedImageView">
+        <attr name="cornerRadius" />
+    </declare-styleable>
+    <declare-styleable name="StateShadowTextView">
+        <attr name="shadowNormal" />
+        <attr name="shadowSelected" />
+        <attr name="shadowPressed" />
+        <attr name="shadowDisabled" />
+    </declare-styleable>
+    <declare-styleable name="FrameLayout">
+        <attr name="foreground" />
+    </declare-styleable>
+    <declare-styleable name="PagerSlidingTabStrip">
+        <attr name="indicatorColor" />
+        <attr name="underlineColor" />
+        <attr name="dividerColor" />
+        <attr name="indicatorHeight" />
+        <attr name="underlineHeight" />
+        <attr name="dividerPadding" />
+        <attr name="tabPaddingLeftRight" />
+        <attr name="scrollOffset" />
+        <attr name="tabBackground" />
+        <attr name="shouldExpand" />
+        <attr name="textAllCaps" />
+    </declare-styleable>
+    <declare-styleable name="ConstrainedLinearLayout">
+        <attr name="max_width" />
+        <attr name="max_height" />
+    </declare-styleable>
+    <declare-styleable name="PullToRefreshView">
+        <attr name="ptrViewDelegateClass" />
+    </declare-styleable>
+    <declare-styleable name="PullToRefreshHeader">
+        <attr name="ptrHeaderBackground" />
+        <attr name="ptrHeaderHeight" />
+        <attr name="ptrHeaderTitleTextAppearance" />
+        <attr name="ptrProgressBarColor" />
+        <attr name="ptrProgressBarStyle" />
+        <attr name="ptrProgressBarHeight" />
+        <attr name="ptrPullText" />
+        <attr name="ptrRefreshingText" />
+        <attr name="ptrReleaseText" />
+        <attr name="ptrSmoothProgressBarStyle" />
+    </declare-styleable>
+</resources>

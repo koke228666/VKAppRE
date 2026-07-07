@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="80.0dp" android:layout_height="80.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/attach_thumb" android:layout_width="match_parent" android:layout_height="match_parent" android:src="#000" android:scaleType="centerCrop" />
+    <ProgressBar android:id="@id/attach_progress" android:layout_width="match_parent" android:layout_height="match_parent" android:indeterminate="false" android:indeterminateOnly="false" android:layout_centerVertical="true" />
+    <TextView android:textSize="15.0dp" android:textColor="#fff" android:gravity="center" android:id="@id/attach_error" android:background="#50000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/error" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/attach_overlay" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/attach_video_overlay" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    <ImageView android:id="@id/attach_remove" android:paddingLeft="6.0dp" android:paddingTop="3.0dp" android:paddingRight="4.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_attach_remove" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <TextView android:textSize="15.0dp" android:textColor="#cfff" android:id="@id/attach_video_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginBottom="5.0dp" android:text="3:11" android:drawableLeft="@drawable/ic_attach_video_play" android:drawablePadding="4.0dp" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+</RelativeLayout>

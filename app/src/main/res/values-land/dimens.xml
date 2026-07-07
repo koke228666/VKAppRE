@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="action_bar_subtitle_text_size">@dimen/action_bar_subtitle_text_size_land</dimen>
+    <dimen name="action_bar_title_text_size">@dimen/action_bar_title_text_size_land</dimen>
+    <dimen name="selected_date_day_size">100.0dp</dimen>
+    <dimen name="selected_date_month_size">30.0dp</dimen>
+    <dimen name="selected_date_year_size">30.0dp</dimen>
+    <dimen name="dialog_height">200.0dp</dimen>
+    <dimen name="left_side_width">250.0dp</dimen>
+</resources>

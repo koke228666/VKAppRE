@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0dp" android:textColor="#47ffffff" android:gravity="center_vertical" android:layout_gravity="left|top" android:orientation="horizontal" android:id="@id/left_quick_search_btn" android:background="@drawable/textfield_left_search" android:paddingLeft="13.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginLeft="12.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="12.0dp" android:layout_marginBottom="6.0dp" android:text="@string/search" android:drawableLeft="@drawable/ic_left_qsearch" android:drawablePadding="8.0dp" />
+</FrameLayout>

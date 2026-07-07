@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.vkontakte.android.ui.FormFieldsLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/form_field_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/wall" android:layout_weight="1.0" android:textAllCaps="true" style="@style/CardsSectionHeader" />
+    <com.vkontakte.android.ui.CompoundRadioGroup android:orientation="vertical" android:id="@id/form_field_radiogroup" android:background="@drawable/bg_post" android:paddingBottom="13.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="0.5" />
+</com.vkontakte.android.ui.FormFieldsLayout>

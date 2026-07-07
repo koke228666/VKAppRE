@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape>
+                    <solid android:color="#2f323a" />
+                    <padding android:left="24.0dp" android:top="8.0dp" android:right="24.0dp" android:bottom="8.0dp" />
+                </shape>
+            </item>
+            <item android:left="-16.0dp" android:top="-8.0dp" android:right="-16.0dp" android:bottom="-8.0dp">
+                <shape>
+                    <solid android:color="#fff" />
+                </shape>
+            </item>
+            <item android:left="-16.0dp" android:top="-7.0dp" android:right="-16.0dp" android:bottom="-8.0dp">
+                <shape>
+                    <solid android:color="#85d3ef" />
+                </shape>
+            </item>
+            <item android:drawable="@drawable/profile_info_divider" android:left="-6.0dp" android:top="-8.0dp" android:right="-6.0dp" />
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape>
+                    <solid android:color="#2f323a" />
+                    <padding android:left="24.0dp" android:top="8.0dp" android:right="24.0dp" android:bottom="8.0dp" />
+                </shape>
+            </item>
+            <item android:left="-16.0dp" android:top="-8.0dp" android:right="-16.0dp" android:bottom="-8.0dp">
+                <shape>
+                    <solid android:color="#fff" />
+                </shape>
+            </item>
+            <item android:drawable="@drawable/profile_info_divider" android:left="-6.0dp" android:top="-8.0dp" android:right="-6.0dp" />
+        </layer-list>
+    </item>
+</selector>

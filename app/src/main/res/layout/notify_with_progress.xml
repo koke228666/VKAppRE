@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/linearLayout1" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+        <TextView android:textSize="17.0dp" android:ellipsize="marquee" android:id="@id/notify_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="3.0dp" android:layout_marginBottom="3.0dp" android:text="TextView" android:lines="1" android:singleLine="true" android:layout_weight="1.0" style="@style/NotificationTitle" />
+        <TextView android:textColor="@color/main_text" android:id="@id/notify_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TextView" android:singleLine="true" style="@style/NotificationText" />
+    </LinearLayout>
+    <ProgressBar android:id="@id/notify_progress" android:layout_width="match_parent" android:layout_height="wrap_content" style="?android:attr/progressBarStyleHorizontal" />
+</LinearLayout>

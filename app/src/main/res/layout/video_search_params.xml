@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:paddingTop="3.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/video_search_duration" style="@style/CardsSectionHeader" />
+        <Spinner android:id="@id/duration_spinner" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_marginLeft="12.0dp" android:layout_marginRight="12.0dp" android:layout_marginBottom="12.0dp" style="@style/HoloSpinnerStyle" />
+        <TextView android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/video_search_date" style="@style/CardsSectionHeader" />
+        <Spinner android:id="@id/date_spinner" android:visibility="gone" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_marginLeft="12.0dp" android:layout_marginRight="12.0dp" android:layout_marginBottom="12.0dp" style="@style/HoloSpinnerStyle" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/video_search_sort" style="@style/CardsSectionHeader" />
+        <Spinner android:id="@id/sort_spinner" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_marginLeft="12.0dp" android:layout_marginRight="12.0dp" android:layout_marginBottom="12.0dp" style="@style/HoloSpinnerStyle" />
+        <CheckBox android:textSize="17.0dp" android:textColor="#000" android:gravity="left|center" android:id="@id/hd_only" android:paddingLeft="10.0dp" android:paddingTop="7.0dp" android:paddingRight="10.0dp" android:paddingBottom="7.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/video_hd_only" android:singleLine="true" style="@style/FlatCheckBox" />
+        <CheckBox android:textSize="17.0dp" android:textColor="#000" android:gravity="left|center" android:id="@id/safe_search" android:paddingLeft="10.0dp" android:paddingTop="7.0dp" android:paddingRight="10.0dp" android:paddingBottom="7.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:checked="true" android:text="@string/sett_safe_search" android:singleLine="true" style="@style/FlatCheckBox" />
+    </LinearLayout>
+</ScrollView>

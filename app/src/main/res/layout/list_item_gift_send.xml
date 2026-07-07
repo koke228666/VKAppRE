@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/bg_post" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dp" android:textColor="#388dc7" android:gravity="center" android:layout_gravity="center" android:paddingTop="1.0dp" android:layout_width="wrap_content" android:layout_height="46.0dp" android:text="@string/send_gift" android:drawableLeft="@drawable/ic_send_gift" android:drawablePadding="5.0dp" />
+</FrameLayout>

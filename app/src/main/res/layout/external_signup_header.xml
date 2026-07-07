@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.vkontakte.android.ui.ConstrainedLinearLayout android:gravity="center_vertical" android:padding="6.0dp" android:layout_width="match_parent" android:layout_height="match_parent" vk:max_width="500.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:vk="http://schemas.android.com/apk/res/com.vkontakte.android">
+    <ImageView android:id="@id/external_photo" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/user_placeholder" />
+    <TextView android:textSize="15.0dp" android:textColor="#000" android:ellipsize="end" android:id="@id/external_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:text="External User Name" android:singleLine="true" />
+</com.vkontakte.android.ui.ConstrainedLinearLayout>

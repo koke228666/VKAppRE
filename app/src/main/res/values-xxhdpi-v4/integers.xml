@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="s1dip">3</integer>
+    <integer name="s2dip">6</integer>
+    <integer name="s3dip">9</integer>
+</resources>

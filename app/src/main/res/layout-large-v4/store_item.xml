@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/sticker_thumb" android:layout_width="match_parent" android:layout_height="197.0dp" android:scaleType="centerCrop" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    <TextView android:textSize="17.0dp" android:textStyle="bold" android:textColor="#000" android:id="@id/sticker_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dp" android:layout_marginTop="9.0dp" android:text="TextView" android:singleLine="true" android:layout_toLeftOf="@id/sticker_btn_wrap" android:layout_below="@id/sticker_thumb" android:layout_alignParentLeft="true" />
+    <TextView android:textSize="15.0dp" android:textColor="#a6a6a6" android:id="@id/sticker_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dp" android:text="TextView" android:singleLine="true" android:drawablePadding="10.0dp" android:layout_below="@id/sticker_title" android:layout_alignRight="@id/sticker_title" android:layout_alignParentLeft="true" />
+    <FrameLayout android:id="@id/sticker_btn_wrap" android:layout_width="wrap_content" android:layout_height="63.0dp" android:layout_marginLeft="13.0dp" android:layout_marginRight="13.0dp" android:layout_below="@id/sticker_thumb" android:layout_alignParentRight="true">
+        <Button android:layout_gravity="center" android:id="@id/sticker_button" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="wrap_content" android:layout_height="36.0dp" android:text="Button" style="@style/BlueButton2" />
+        <ProgressBar android:layout_gravity="center_vertical" android:id="@id/sticker_progress" android:layout_width="23.0dp" android:layout_height="23.0dp" android:layout_marginRight="10.0dp" android:max="100" android:indeterminate="false" android:indeterminateOnly="false" />
+        <ImageView android:layout_gravity="center" android:id="@id/sticker_ok" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_suggest_added_disabled" />
+        <ImageView android:layout_gravity="center" android:id="@id/sticker_error" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_red_error" />
+    </FrameLayout>
+</RelativeLayout>

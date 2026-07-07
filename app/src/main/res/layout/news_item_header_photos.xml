@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/user_profile_btn" android:background="@drawable/photo_list_name_btn" android:layout_width="match_parent" android:layout_height="61.0dp" android:layout_marginLeft="@dimen/list_side_padding_neg" android:layout_marginRight="@dimen/list_side_padding_neg" />
+    <ImageView android:id="@id/user_photo" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:src="@drawable/photo_loading" android:scaleType="fitCenter" android:layout_alignParentTop="true" />
+    <TextView android:textSize="17.0dp" android:textColor="#fff" android:ellipsize="marquee" android:id="@id/poster_name_view" android:paddingLeft="12.0dp" android:paddingTop="3.5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Poster Name" android:singleLine="true" android:layout_toRightOf="@id/user_photo" android:layout_alignParentTop="true" />
+    <TextView android:textSize="15.0dp" android:textColor="#9fff" android:ellipsize="end" android:gravity="left" android:id="@id/post_info_view" android:paddingLeft="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="post date" android:singleLine="true" android:layout_toRightOf="@id/user_photo" android:layout_below="@id/poster_name_view" android:layout_alignBottom="@id/user_photo" />
+</RelativeLayout>

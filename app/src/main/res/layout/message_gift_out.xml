@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="right|bottom" android:orientation="horizontal" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/msg_progress" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="12.0dp" />
+    <ImageView android:id="@id/msg_failed" android:layout_width="40.0dp" android:layout_height="wrap_content" android:layout_marginRight="7.0dp" android:layout_marginBottom="7.0dp" android:src="@drawable/ic_msg_error" />
+    <TextView android:textSize="13.0dp" android:textStyle="italic" android:textColor="#9faab7" android:gravity="right|center" android:id="@id/msg_time" android:layout_width="40.0dp" android:layout_height="wrap_content" android:layout_marginRight="7.0dp" android:layout_marginBottom="4.0dp" android:text="time" android:shadowColor="#fff" android:shadowDy="1.0" android:shadowRadius="1.0E-6" />
+    <com.vkontakte.android.ui.MessageRelativeLayout android:id="@id/msg_wrap" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="3.0dp">
+        <FrameLayout android:id="@id/msg_attachments_wrapper" android:background="@drawable/bg_msg_out_top_gift" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.vkontakte.android.ui.FlowLayout android:id="@id/msg_attachments" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+        <com.vkontakte.android.ui.CorrectlyMeasuringTextView android:textSize="15.0dp" android:textColor="#857556" android:gravity="center" android:id="@id/msg_text" android:background="@drawable/bg_msg_out_bottom_gift" android:paddingTop="6.0dp" android:paddingBottom="9.5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Gift" android:layout_below="@id/msg_attachments_wrapper" android:layout_alignLeft="@id/msg_attachments_wrapper" android:layout_alignRight="@id/msg_attachments_wrapper" />
+    </com.vkontakte.android.ui.MessageRelativeLayout>
+</LinearLayout>

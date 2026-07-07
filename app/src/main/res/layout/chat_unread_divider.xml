@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/view1" android:background="#cdd3dc" android:layout_width="wrap_content" android:layout_height="1.0dp" android:layout_weight="1.0" />
+    <TextView android:textSize="15.0dp" android:textColor="#929dae" android:id="@id/textView1" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/unread_messages" android:drawableRight="@drawable/ic_unread_arrow" android:drawablePadding="8.0dp" />
+    <View android:id="@id/view1" android:background="#cdd3dc" android:layout_width="wrap_content" android:layout_height="1.0dp" android:layout_weight="1.0" />
+</LinearLayout>

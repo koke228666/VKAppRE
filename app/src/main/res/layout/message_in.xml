@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="left|bottom" android:orientation="horizontal" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/msg_sender_photo" android:layout_width="33.0dp" android:layout_height="33.0dp" android:layout_marginLeft="8.0dp" android:layout_marginBottom="2.0dp" android:src="@drawable/photo_loading" />
+    <com.vkontakte.android.ui.MessageLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/msg_wrap" android:background="@drawable/bg_msg_in_full" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:layout_marginRight="50.0dp">
+        <com.vkontakte.android.ui.CorrectlyMeasuringTextView android:textSize="16.0dp" android:textColor="#000" android:layout_gravity="left" android:id="@id/msg_text" android:paddingLeft="7.0dp" android:paddingTop="2.0dp" android:paddingRight="7.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TextViewf" />
+        <com.vkontakte.android.ui.FlowLayout android:id="@id/msg_attachments" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-10.0dp" />
+    </com.vkontakte.android.ui.MessageLinearLayout>
+    <TextView android:textSize="13.0dp" android:textStyle="italic" android:textColor="#9faab7" android:gravity="left" android:id="@id/msg_time" android:layout_width="50.0dp" android:layout_height="wrap_content" android:layout_marginLeft="-44.0dp" android:layout_marginBottom="4.0dp" android:text="22:22" android:shadowColor="#fff" android:shadowDy="1.0" android:shadowRadius="1.0E-6" />
+</LinearLayout>

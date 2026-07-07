@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/album_thumb" android:background="#282828" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <LinearLayout android:gravity="bottom" android:layout_gravity="bottom" android:orientation="vertical" android:background="#3000" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="28.0dp" android:textColor="#fff" android:ellipsize="marquee" android:id="@id/album_title" android:duplicateParentState="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Album Title" android:singleLine="true" android:shadowColor="#bf000000" android:shadowDy="2.0" android:shadowRadius="4.0" />
+        <TextView android:textSize="17.0dp" android:textColor="#cfff" android:id="@id/album_qty" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="9000 photos" android:shadowColor="#bf000000" android:shadowDy="2.0" android:shadowRadius="4.0" />
+        <TextView android:textSize="17.0dp" android:textColor="#cfff" android:id="@id/album_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="description qweqwe" android:shadowColor="#bf000000" android:shadowDy="2.0" android:shadowRadius="4.0" />
+    </LinearLayout>
+</FrameLayout>

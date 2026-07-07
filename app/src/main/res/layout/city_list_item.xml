@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="10.0dp" android:paddingTop="15.0dp" android:paddingRight="10.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dp" android:textColor="#000" android:id="@id/city_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="City" />
+    <TextView android:textSize="14.0dp" android:textColor="#8000" android:id="@id/city_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Area, Region" />
+</LinearLayout>

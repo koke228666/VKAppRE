@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="?android:dividerHorizontal" android:showDividers="middle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:vk="http://schemas.android.com/apk/res/com.vkontakte.android">
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/photo" android:layout_width="90.0dp" android:layout_height="90.0dp" android:layout_marginRight="15.0dp" android:src="@drawable/user_placeholder" />
+                <TextView android:textSize="17.0dp" android:textStyle="bold" android:textColor="#000" android:ellipsize="end" android:id="@id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="15.0dp" android:text="User Name" android:singleLine="true" android:layout_toRightOf="@id/photo" android:layout_alignTop="@id/photo" />
+                <TextView android:textSize="15.0dp" android:textColor="#777" android:id="@id/description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginRight="15.0dp" android:text="Qwe qwe qwe description" android:layout_toRightOf="@id/photo" android:layout_below="@id/name" />
+            </RelativeLayout>
+            <com.vkontakte.android.ui.FormFieldsLayout android:id="@id/group_access_block" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="17.0dp" android:textStyle="bold" android:textColor="#000" android:id="@id/group_access_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/group_access_level" />
+                <com.vkontakte.android.ui.CompoundRadioGroup android:orientation="vertical" android:id="@id/group_access_radiogroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="0.5">
+                    <com.vkontakte.android.ui.CheckableRelativeLayout android:id="@id/moder" android:paddingRight="10.0dp" android:paddingBottom="13.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <RadioButton android:id="@android:id/checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:layout_marginTop="7.0dp" android:layout_marginRight="3.0dp" />
+                        <TextView android:textSize="17.0dp" android:textColor="#000" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:text="@string/group_level_moderator" android:layout_weight="1.0" android:layout_toRightOf="@android:id/checkbox" />
+                        <TextView android:textSize="15.0dp" android:textColor="#b8b8b8" android:id="@id/description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/group_moder_desc" android:layout_toRightOf="@android:id/checkbox" android:layout_below="@id/title" />
+                    </com.vkontakte.android.ui.CheckableRelativeLayout>
+                    <com.vkontakte.android.ui.CheckableRelativeLayout android:id="@id/editor" android:paddingRight="10.0dp" android:paddingBottom="13.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <RadioButton android:id="@android:id/checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:layout_marginTop="7.0dp" android:layout_marginRight="3.0dp" />
+                        <TextView android:textSize="17.0dp" android:textColor="#000" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:text="@string/group_level_editor" android:layout_weight="1.0" android:layout_toRightOf="@android:id/checkbox" />
+                        <TextView android:textSize="15.0dp" android:textColor="#b8b8b8" android:id="@id/description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/group_editor_desc" android:layout_toRightOf="@android:id/checkbox" android:layout_below="@id/title" />
+                    </com.vkontakte.android.ui.CheckableRelativeLayout>
+                    <com.vkontakte.android.ui.CheckableRelativeLayout android:id="@id/admin" android:paddingRight="10.0dp" android:paddingBottom="13.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <RadioButton android:id="@android:id/checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:layout_marginTop="7.0dp" android:layout_marginRight="3.0dp" />
+                        <TextView android:textSize="17.0dp" android:textColor="#000" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:text="@string/group_level_admin" android:layout_weight="1.0" android:layout_toRightOf="@android:id/checkbox" />
+                        <TextView android:textSize="15.0dp" android:textColor="#b8b8b8" android:id="@id/description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/group_admin_desc" android:layout_toRightOf="@android:id/checkbox" android:layout_below="@id/title" />
+                    </com.vkontakte.android.ui.CheckableRelativeLayout>
+                </com.vkontakte.android.ui.CompoundRadioGroup>
+            </com.vkontakte.android.ui.FormFieldsLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <CheckBox android:textSize="17.0dp" android:textColor="#000" android:id="@id/show_in_contacts" android:paddingLeft="5.0dp" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginLeft="5.0dp" android:text="@string/show_in_contacts" />
+                <EditText android:textColor="#000" android:textColorHint="#b8b8b8" android:id="@id/group_admin_contact_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/group_contacts_label" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" style="?android:buttonBarStyle">
+        <Button android:id="@id/button_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:layout_weight="1.0" style="?android:buttonBarButtonStyle" />
+        <Button android:id="@id/button_remove" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/group_remove_manager" android:layout_weight="1.0" style="?android:buttonBarButtonStyle" />
+        <Button android:id="@id/button_done" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/group_save_manager" android:layout_weight="1.0" style="?android:buttonBarButtonStyle" />
+    </LinearLayout>
+</LinearLayout>

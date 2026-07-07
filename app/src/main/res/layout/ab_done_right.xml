@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/view1" android:background="#3fff" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" />
+    <TextView android:textSize="12.0dp" android:textStyle="bold" android:textColor="#fff" android:gravity="center" android:id="@id/ab_done_text" android:background="@drawable/highlight" android:paddingLeft="11.0dp" android:paddingRight="11.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/send" android:drawableLeft="@drawable/ic_ab_done" android:drawablePadding="8.0dp" android:textAllCaps="true" />
+</LinearLayout>

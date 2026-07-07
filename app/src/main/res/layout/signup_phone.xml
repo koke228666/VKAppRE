@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:vk="http://schemas.android.com/apk/res/com.vkontakte.android">
+    <com.vkontakte.android.ui.ConstrainedLinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:padding="6.0dp" android:layout_width="match_parent" android:layout_height="match_parent" vk:max_width="500.0dp">
+        <TextView android:textSize="16.0dp" android:textColor="#797c80" android:id="@id/signup_phone_text" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/signup_phone_explain" android:shadowColor="#fff" android:shadowDy="1.0" android:shadowRadius="1.0" />
+        <Spinner android:id="@id/signup_phone_countries" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:dropDownWidth="match_parent" android:dropDownVerticalOffset="-4.0dp" style="@style/CardTextEdit" />
+        <LinearLayout android:id="@id/signup_phone_number_wrap" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <EditText android:gravity="center_horizontal" android:id="@id/signup_phone_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="80.0dp" android:inputType="phone" style="@style/CardTextEdit" />
+            <com.vkontakte.android.ui.XEditText android:id="@id/signup_phone_number" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="-7.0dp" android:hint="@string/signup_phone_hint" android:layout_weight="1.0" android:inputType="phone" style="@style/CardTextEdit" />
+        </LinearLayout>
+        <Button android:textSize="16.0dp" android:textColor="@color/blue_btn_text" android:id="@id/signup_btn_next" android:background="@drawable/btn_register_blue" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="8.0dp" android:text="@string/signup_confirm" />
+        <TextView android:textSize="17.0dp" android:textColor="#818891" android:gravity="center" android:id="@id/auth_forgot" android:background="@drawable/highlight" android:padding="15.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/forgot_phone" />
+    </com.vkontakte.android.ui.ConstrainedLinearLayout>
+</ScrollView>

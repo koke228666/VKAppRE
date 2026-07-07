@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:insetLeft="-2.0dp" android:insetRight="-2.0dp" android:insetTop="-2.0dp" android:insetBottom="-10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape android:shape="rectangle">
+        <stroke android:width="2.0dp" android:color="@color/cards_bg" />
+        <solid android:color="#00000000" />
+        <corners android:radius="3.0dp" />
+    </shape>
+</inset>

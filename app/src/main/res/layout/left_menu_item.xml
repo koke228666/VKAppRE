@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="55.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/leftmenu_icon" android:paddingLeft="2.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="15.0dp" android:layout_marginRight="10.0dp" android:src="@null" android:scaleType="center" />
+    <TextView android:textSize="17.0dp" android:textColor="#fff" android:id="@id/leftmenu_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="TextView" android:singleLine="true" android:layout_weight="1.0" />
+    <TextView android:textSize="16.0dp" android:textColor="@color/left_counter" android:gravity="center" android:id="@id/leftmenu_counter" android:background="@drawable/left_notify" android:paddingLeft="6.0dp" android:paddingRight="6.0dp" android:layout_width="wrap_content" android:layout_height="27.0dp" android:layout_marginRight="27.0dp" android:minWidth="23.0dp" android:text="1" android:singleLine="true" />
+</LinearLayout>

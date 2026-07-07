@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@drawable/profile_counter" android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="28.0dp" android:textColor="@color/profile_counter" android:id="@id/profile_counter_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-4.0dp" android:text="250" android:singleLine="true" />
+    <TextView android:textSize="14.0dp" android:textColor="@color/profile_counter" android:id="@id/profile_counter_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-7.0dp" android:text="friends" android:singleLine="true" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.vkontakte.android.ui.CheckableRelativeLayout android:id="@id/access_open" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioButton android:id="@android:id/checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:layout_marginTop="7.0dp" android:layout_marginRight="3.0dp" style="@style/FlatRadioButton" />
+    <TextView android:textSize="17.0dp" android:textColor="#000" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:text="@string/group_open" android:layout_weight="1.0" android:layout_toRightOf="@android:id/checkbox" />
+    <TextView android:textSize="15.0dp" android:textColor="#b8b8b8" android:id="@id/description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/group_open_descr" android:layout_toRightOf="@android:id/checkbox" android:layout_below="@id/title" />
+</com.vkontakte.android.ui.CheckableRelativeLayout>

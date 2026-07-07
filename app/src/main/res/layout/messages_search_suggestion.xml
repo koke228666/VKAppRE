@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.vkontakte.android.ui.FullWidthLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/msg_suggestion_photo" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@drawable/photo_loading" />
+    <TextView android:textSize="18.0dp" android:textColor="#000" android:id="@id/msg_suggestion_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="TextView" android:singleLine="true" android:layout_weight="1.0" />
+</com.vkontakte.android.ui.FullWidthLinearLayout>

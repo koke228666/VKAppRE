@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textSize="18.0dp" android:textColor="#000" android:textColorHint="#b8b8b8" android:id="@id/poll_option_text" android:background="@null" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="48.0dp" android:hint="@string/poll_option_placeholder" android:singleLine="true" android:layout_toLeftOf="@id/poll_option_remove" android:inputType="textCapSentences" />
+    <ImageView android:id="@id/poll_option_remove" android:background="@drawable/highlight" android:padding="10.0dp" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_list_remove" android:scaleType="center" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <View android:id="@id/divider" android:background="#e5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_below="@id/poll_option_text" />
+</RelativeLayout>

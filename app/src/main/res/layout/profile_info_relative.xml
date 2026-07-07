@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/RelativeLayout1" android:background="@drawable/bg_profile_info_item" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/profile_info_photo" android:layout_width="47.0dp" android:layout_height="47.0dp" android:src="@drawable/photo_loading" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    <TextView android:textSize="17.0dp" android:textColor="#000" android:id="@id/profile_info_text" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginTop="3.0dp" android:text="Info Data" android:layout_toRightOf="@id/profile_info_photo" android:layout_alignParentTop="true" />
+    <TextView android:textSize="12.0dp" android:textColor="#96000000" android:id="@id/profile_info_title" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Info title" android:layout_below="@id/profile_info_text" android:layout_alignLeft="@id/profile_info_text" android:textAllCaps="true" />
+</RelativeLayout>

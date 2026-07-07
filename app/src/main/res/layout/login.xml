@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/cards_bg" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:vk="http://schemas.android.com/apk/res/com.vkontakte.android">
+    <com.vkontakte.android.ui.ConstrainedLinearLayout android:layout_gravity="@integer/login_form_gravity" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" vk:max_width="390.0dp">
+        <EditText android:id="@id/auth_login" android:background="@drawable/bg_post_comments_top" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="55.0dp" android:hint="@string/mail_or_login" android:inputType="textEmailAddress" style="@style/CardTextEdit">
+            <requestFocus />
+        </EditText>
+        <EditText android:id="@id/auth_pass" android:background="@drawable/bg_post_comments_btm" android:paddingTop="10.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="54.0dp" android:hint="@string/password" android:inputType="textPassword" style="@style/CardTextEdit" />
+        <Button android:textSize="16.0dp" android:textColor="@color/blue_btn_text" android:id="@id/auth_btn" android:background="@drawable/btn_register_blue" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="5.0dp" android:layout_marginRight="8.0dp" android:text="@string/log_in" />
+        <TextView android:textSize="17.0dp" android:textColor="#818891" android:gravity="center" android:id="@id/auth_forgot" android:background="@drawable/highlight" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/forgot_pass" />
+    </com.vkontakte.android.ui.ConstrainedLinearLayout>
+</ScrollView>

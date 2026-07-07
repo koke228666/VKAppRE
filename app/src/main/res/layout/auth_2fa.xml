@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0dp" android:textColor="#000" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:text="New Text" />
+    <EditText android:gravity="center_horizontal" android:id="@id/code_edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/auth_code_hint" android:inputType="number" />
+    <FrameLayout android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0dp" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/auth_2fa_retry" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/auth_alt" style="@style/big_link_button" />
+        <ProgressBar android:layout_gravity="center" android:id="@id/auth_2fa_progress" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+    </FrameLayout>
+</LinearLayout>

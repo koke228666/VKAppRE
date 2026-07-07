@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/wall_view_nlikesw" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:paddingBottom="7.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="1.0dp">
+        <FrameLayout android:layout_gravity="center" android:id="@id/wall_view_like_wrap" android:background="@drawable/btn_post" android:layout_width="wrap_content" android:layout_height="35.0dp" android:foreground="@drawable/btn_post_hl" android:minWidth="46.0dp">
+            <TextView android:textSize="16.0dp" android:textColor="#b3b3b3" android:gravity="center" android:layout_gravity="center" android:id="@id/wall_view_like" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="11.0dp" android:layout_marginRight="11.0dp" android:text="32" android:drawableLeft="@drawable/ic_post_like" android:drawablePadding="8.0dp" />
+        </FrameLayout>
+        <com.vkontakte.android.ui.PhotoStripView android:id="@id/wall_view_like_photos" android:layout_width="match_parent" android:layout_height="35.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" android:layout_weight="1.0" />
+        <FrameLayout android:layout_gravity="center" android:id="@id/wall_view_repost_wrap" android:background="@drawable/btn_post" android:layout_width="wrap_content" android:layout_height="35.0dp" android:foreground="@drawable/btn_post_hl" android:minWidth="46.0dp">
+            <TextView android:textSize="16.0dp" android:textColor="#b3b3b3" android:gravity="center" android:layout_gravity="center" android:id="@id/wall_view_repost" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="11.0dp" android:layout_marginRight="11.0dp" android:text="" android:drawableLeft="@drawable/ic_post_repost" android:drawablePadding="8.0dp" />
+        </FrameLayout>
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:id="@id/divider" android:background="#e5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" />
+</FrameLayout>

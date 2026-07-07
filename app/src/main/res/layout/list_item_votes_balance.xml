@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="17.5dp" android:paddingRight="17.5dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="15.0dp" android:textStyle="bold" android:textColor="#858585" android:paddingTop="19.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/votes_balance_label" android:textAllCaps="true" />
+    <TextView android:textSize="17.0dp" android:textStyle="bold" android:textColor="#0f0f0f" android:id="@id/balance" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+    <TextView android:textSize="15.0dp" android:textStyle="bold" android:textColor="#858585" android:id="@id/votes_required_label" android:paddingTop="19.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/votes_summary_label" android:textAllCaps="true" />
+    <TextView android:textSize="17.0dp" android:textStyle="bold" android:textColor="#0f0f0f" android:id="@id/required" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+    <TextView android:textSize="15.0dp" android:textStyle="bold" android:textColor="#858585" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/votes_buy" android:textAllCaps="true" />
+</LinearLayout>

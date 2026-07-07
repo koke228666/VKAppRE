@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/chat_edit_stitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/chat_title" android:layout_alignRight="@id/chat_edit_title" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:textAllCaps="true" style="@style/CardsSectionHeader" />
+    <ImageView android:id="@id/chat_edit_photo" android:background="@drawable/bg_post" android:layout_width="92.0dp" android:layout_height="86.0dp" android:src="@drawable/ic_chat_multi" android:scaleType="centerCrop" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <EditText android:textSize="19.0dp" android:textColor="#000" android:id="@id/chat_edit_title" android:background="@drawable/bg_post" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:hint="@string/enter_chat_title" android:singleLine="true" android:layout_toLeftOf="@id/chat_edit_photo" android:layout_below="@id/chat_edit_stitle" android:layout_alignParentLeft="true" android:layout_alignWithParentIfMissing="true" />
+</RelativeLayout>

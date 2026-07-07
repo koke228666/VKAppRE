@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.vkontakte.android.photopicker.view.LocalImageView android:id="@id/tiv_album_image" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginRight="10.0dp" android:scaleType="centerCrop" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/tiv_album_image">
+        <TextView android:textSize="@dimen/action_bar_title_text_size" android:textColor="#000000" android:gravity="left|bottom" android:id="@id/tv_title" android:paddingBottom="1.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:singleLine="true" />
+        <TextView android:textSize="@dimen/action_bar_subtitle_text_size" android:textColor="#999999" android:gravity="left|top" android:id="@id/tv_photos_count" android:layout_width="wrap_content" android:layout_height="match_parent" android:singleLine="true" />
+    </LinearLayout>
+</RelativeLayout>

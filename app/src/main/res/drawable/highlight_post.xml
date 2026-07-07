@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:exitFadeDuration="300"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item android:left="8.5dp" android:top="8.0dp" android:right="8.5dp" android:bottom="2.0dp">
+                <shape>
+                    <solid android:color="#668cd5fa" />
+                    <corners android:radius="2.0dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

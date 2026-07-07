@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/container" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_gravity="center" android:id="@id/progress" android:layout_width="50.0dp" android:layout_height="50.0dp" style="@android:style/Widget.Holo.Light.ProgressBar" />
+    <TextView android:textSize="18.0sp" android:textColor="#555555" android:gravity="center" android:id="@id/tv_no_images_message" android:padding="20.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/no_images_found_on_the_device" />
+</FrameLayout>

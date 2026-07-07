@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="gridview_item_width_album">@dimen/gridview_item_dimension_album_large</dimen>
+    <dimen name="gridview_item_width_image">@dimen/gridview_item_dimension_image_large</dimen>
+</resources>

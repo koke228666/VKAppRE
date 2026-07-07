@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="album_numphotos">
+        <item quantity="other">%d fotos</item>
+        <item quantity="one">%d foto</item>
+    </plurals>
+    <plurals name="album_video_count">
+        <item quantity="other">%d vídeos</item>
+        <item quantity="one">%d vídeo</item>
+    </plurals>
+    <plurals name="albums">
+        <item quantity="other">%d álbuns</item>
+        <item quantity="one">%d álbum</item>
+    </plurals>
+    <plurals name="balance_votes">
+        <item quantity="other">%d votos</item>
+        <item quantity="one">%d voto</item>
+    </plurals>
+    <plurals name="birthday_age">
+        <item quantity="other">%d anos</item>
+        <item quantity="one">%d ano</item>
+    </plurals>
+    <plurals name="chat_members">
+        <item quantity="other">%d participantes</item>
+        <item quantity="one">%d participante</item>
+    </plurals>
+    <plurals name="date_ago_mins">
+        <item quantity="other">%d minutos atrás</item>
+        <item quantity="one">um minuto atrás</item>
+    </plurals>
+    <plurals name="date_ago_secs">
+        <item quantity="other">%d segundos atrás</item>
+        <item quantity="one">um segundo atrás</item>
+    </plurals>
+    <plurals name="events">
+        <item quantity="other">%d eventos</item>
+        <item quantity="one">%d evento</item>
+    </plurals>
+    <plurals name="friends_mutual">
+        <item quantity="other">%d em comum</item>
+        <item quantity="one">%d em comum</item>
+    </plurals>
+    <plurals name="friends_tab_all">
+        <item quantity="other">%d amigos</item>
+        <item quantity="one">%d amigo</item>
+    </plurals>
+    <plurals name="friends_tab_online">
+        <item quantity="other">%d online</item>
+        <item quantity="one">%d online</item>
+    </plurals>
+    <plurals name="games_friends">
+        <item quantity="other">%d amigos jogando</item>
+        <item quantity="one">%d amigo jogando</item>
+    </plurals>
+    <plurals name="games_requests">
+        <item quantity="other">%d solicitações novas</item>
+        <item quantity="one">%d solicitação nova</item>
+    </plurals>
+    <plurals name="games_show_more_reqs">
+        <item quantity="other">Mostrar %d mais solicitações</item>
+        <item quantity="one">Mostrar %d mais solicitação</item>
+    </plurals>
+    <plurals name="gifts">
+        <item quantity="other">%d presentes</item>
+        <item quantity="one">%d presente</item>
+    </plurals>
+    <plurals name="gifts_remains">
+        <item quantity="other">%d presentes restantes</item>
+        <item quantity="one">%d presente restante</item>
+    </plurals>
+    <plurals name="group_members">
+        <item quantity="other">%d membros</item>
+        <item quantity="one">%d membro</item>
+    </plurals>
+    <plurals name="groups">
+        <item quantity="other">%d comunidades</item>
+        <item quantity="one">%d comunidade</item>
+    </plurals>
+    <plurals name="like_notification_multiple">
+        <item quantity="other">%d pessoas</item>
+        <item quantity="one">%d pessoa</item>
+    </plurals>
+    <plurals name="like_notification_stacked">
+        <item quantity="other">%d novas notificações</item>
+        <item quantity="one">%d nova notificação</item>
+    </plurals>
+    <plurals name="messages">
+        <item quantity="other">mensagens</item>
+        <item quantity="one">mensagem</item>
+    </plurals>
+    <plurals name="ncomments_last">
+        <item quantity="other">Último de %d comentários</item>
+        <item quantity="one">Um comentário</item>
+    </plurals>
+    <plurals name="new_posts">
+        <item quantity="other">Mostrar %d publicações novas</item>
+        <item quantity="one">Mostrar %d publicação nova</item>
+    </plurals>
+    <plurals name="news_added_photo_f">
+        <item quantity="other">adicionou %d fotos</item>
+        <item quantity="one">adicionou uma foto</item>
+    </plurals>
+    <plurals name="news_added_photo_m">
+        <item quantity="other">adicionou %d fotos</item>
+        <item quantity="one">adicionou uma foto</item>
+    </plurals>
+    <plurals name="news_tagged_photo_f">
+        <item quantity="other">foi marcada em %d fotos</item>
+        <item quantity="one">foi marcada na foto</item>
+    </plurals>
+    <plurals name="news_tagged_photo_m">
+        <item quantity="other">foi marcado em %d fotos</item>
+        <item quantity="one">foi marcado na foto</item>
+    </plurals>
+    <plurals name="ntf_x_more_users">
+        <item quantity="other">e mais &lt;b>%d&lt;/b> pessoas</item>
+        <item quantity="one">e mais &lt;b>%d&lt;/b> pessoa</item>
+    </plurals>
+    <plurals name="num_attach_audio">
+        <item quantity="other">%d arquivos de áudio</item>
+        <item quantity="one">Arquivo de áudio</item>
+    </plurals>
+    <plurals name="num_attach_document">
+        <item quantity="other">%d documentos</item>
+        <item quantity="one">Documento</item>
+    </plurals>
+    <plurals name="num_attach_fwd_message">
+        <item quantity="other">%d mensagens encaminhadas</item>
+        <item quantity="one">Mensagem encaminhada</item>
+    </plurals>
+    <plurals name="num_attach_photo">
+        <item quantity="other">%d fotos</item>
+        <item quantity="one">Foto</item>
+    </plurals>
+    <plurals name="num_attach_video">
+        <item quantity="other">%d vídeos</item>
+        <item quantity="one">Vídeo</item>
+    </plurals>
+    <plurals name="num_mutual_friends_req">
+        <item quantity="other">%d amigos em comum</item>
+        <item quantity="one">Um amigo em comum</item>
+    </plurals>
+    <plurals name="num_new_messages">
+        <item quantity="other">Você tem %d mensagens novas.</item>
+        <item quantity="one">Você tem uma mensagem nova.</item>
+    </plurals>
+    <plurals name="num_poll_votes">
+        <item quantity="other">%d votos</item>
+        <item quantity="one">%d voto</item>
+    </plurals>
+    <plurals name="people_found">
+        <item quantity="other">%d pessoas encontradas</item>
+        <item quantity="one">Uma pessoa enconrada</item>
+    </plurals>
+    <plurals name="photos">
+        <item quantity="other">%d fotos</item>
+        <item quantity="one">%d foto</item>
+    </plurals>
+    <plurals name="photos_tagged_short_f">
+        <item quantity="other">marcada em %d fotos</item>
+        <item quantity="one">marcada na foto</item>
+    </plurals>
+    <plurals name="photos_tagged_short_m">
+        <item quantity="other">marcado em %d fotos</item>
+        <item quantity="one">marcado na foto</item>
+    </plurals>
+    <plurals name="postponed_posts">
+        <item quantity="other">Mostrar %d publicações agendadas</item>
+        <item quantity="one">Mostrar %d publicação agendada</item>
+    </plurals>
+    <plurals name="profile_age_years">
+        <item quantity="other">%d anos</item>
+        <item quantity="one">%d ano</item>
+    </plurals>
+    <plurals name="profile_audios">
+        <item quantity="other">áudios</item>
+        <item quantity="one">áudio</item>
+    </plurals>
+    <plurals name="profile_docs">
+        <item quantity="other">documentos</item>
+        <item quantity="one">documento</item>
+    </plurals>
+    <plurals name="profile_followers">
+        <item quantity="other">seguidores</item>
+        <item quantity="one">seguidor</item>
+    </plurals>
+    <plurals name="profile_friends">
+        <item quantity="other">amigos</item>
+        <item quantity="one">amigo</item>
+    </plurals>
+    <plurals name="profile_groups">
+        <item quantity="other">grupos</item>
+        <item quantity="one">grupo</item>
+    </plurals>
+    <plurals name="profile_members">
+        <item quantity="other">membros</item>
+        <item quantity="one">membro</item>
+    </plurals>
+    <plurals name="profile_mutual_friends">
+        <item quantity="other">em comum</item>
+        <item quantity="one">em comum</item>
+    </plurals>
+    <plurals name="profile_photos">
+        <item quantity="other">fotos</item>
+        <item quantity="one">foto</item>
+    </plurals>
+    <plurals name="profile_topics">
+        <item quantity="other">tópicos</item>
+        <item quantity="one">tópico</item>
+    </plurals>
+    <plurals name="profile_videos">
+        <item quantity="other">vídeos</item>
+        <item quantity="one">vídeo</item>
+    </plurals>
+    <plurals name="qty_msgs">
+        <item quantity="other">%d mensagens</item>
+        <item quantity="one">esta mensagem</item>
+    </plurals>
+    <plurals name="show_more_notifications">
+        <item quantity="other">Mostrar mais %d</item>
+        <item quantity="one">Mostrar mais uma</item>
+    </plurals>
+    <plurals name="suggested_posts">
+        <item quantity="other">Mostrar %d publicações sugeridas</item>
+        <item quantity="one">Mostrar %d publicação sugerida</item>
+    </plurals>
+    <plurals name="suggested_posts_by_me">
+        <item quantity="other">Você sugeriu %d publicações</item>
+        <item quantity="one">Você sugeriu %d publicação</item>
+    </plurals>
+    <plurals name="topic_posts">
+        <item quantity="other">%d publicações</item>
+        <item quantity="one">%d publicação</item>
+    </plurals>
+    <plurals name="video_views">
+        <item quantity="other">%d visualizações</item>
+        <item quantity="one">%d visualização</item>
+    </plurals>
+    <plurals name="wallview_comments">
+        <item quantity="other">Mostrar mais %d comentários</item>
+        <item quantity="one">Mostrar mais um comentário</item>
+    </plurals>
+    <plurals name="wallview_likes">
+        <item quantity="other">%d pessoas curtiram isso</item>
+        <item quantity="one">Uma pessoa curtiu isso</item>
+    </plurals>
+    <plurals name="wallview_likes_me">
+        <item quantity="other">Você e mais %d pessoas curtiram isso</item>
+        <item quantity="one">Você e mais uma pessoa curtiram isso</item>
+    </plurals>
+    <plurals name="x_stickers">
+        <item quantity="other">%d adesivos</item>
+        <item quantity="one">%d adesivo</item>
+    </plurals>
+</resources>
