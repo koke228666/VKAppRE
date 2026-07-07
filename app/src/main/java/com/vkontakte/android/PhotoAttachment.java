@@ -95,9 +95,9 @@ public class PhotoAttachment extends Attachment implements ThumbAttachment, Imag
         if (this.images.containsKey("x")) {
             this.srcBig = this.images.get(((Global.displayDensity > 1.0f || Global.isTablet) && this.images.containsKey("y")) ? "y" : "x").url;
         } else {
-            this.srcBig = "http://vk.com/images/x_null.gif";
+            this.srcBig = "http://openvk.xyz/images/x_null.gif";
         }
-        this.srcThumb = this.images.containsKey("m") ? this.images.get("m").url : "http://vk.com/images/x_null.gif";
+        this.srcThumb = this.images.containsKey("m") ? this.images.get("m").url : "http://openvk.xyz/images/x_null.gif";
         this.lat = lat;
         this.lon = lon;
     }

@@ -104,7 +104,7 @@ public class SDKAuthActivity extends VKActivity {
         LinkedHashMap<String, String> params = new LinkedHashMap<>();
         params.put("client_id", getIntent().getIntExtra("client_id", 0) + "");
         params.put("scope", getIntent().getStringExtra("scope"));
-        params.put(ServerProtocol.DIALOG_PARAM_REDIRECT_URI, "https://oauth.vk.com/blank.html");
+        params.put(ServerProtocol.DIALOG_PARAM_REDIRECT_URI, "https://openvk.xyz/blank.html");
         params.put(ServerProtocol.DIALOG_PARAM_DISPLAY, "android");
         params.put(ServerProtocol.DIALOG_PARAM_RESPONSE_TYPE, ServerProtocol.DIALOG_RESPONSE_TYPE_TOKEN);
         params.put("access_token", Global.accessToken);
@@ -114,7 +114,7 @@ public class SDKAuthActivity extends VKActivity {
         if (getIntent().hasExtra("revoke")) {
             params.put("revoke", AppEventsConstants.EVENT_PARAM_VALUE_YES);
         }
-        Uri.Builder bldr = new Uri.Builder().scheme("https").authority("oauth.vk.com").path("/authorize");
+        Uri.Builder bldr = new Uri.Builder().scheme("https").authority("openvk.xyz").path("/authorize");
         Set<String> e = params.keySet();
         for (String k : e) {
             bldr.appendQueryParameter(k, params.get(k));
@@ -161,7 +161,7 @@ public class SDKAuthActivity extends VKActivity {
         @Override // android.webkit.WebViewClient
         public boolean shouldOverrideUrlLoading(WebView view, String url) {
             Uri uri = Uri.parse(url);
-            if ("oauth.vk.com".equals(uri.getHost()) && "/blank.html".equals(uri.getPath())) {
+            if ("openvk.xyz".equals(uri.getHost()) && "/blank.html".equals(uri.getPath())) {
                 Uri uri2 = Uri.parse(url.replace('#', '?'));
                 if (uri2.getQueryParameter("error") != null) {
                     Log.w(SDKAuthActivity.TAG, "Auth not successful [fail]: " + url);

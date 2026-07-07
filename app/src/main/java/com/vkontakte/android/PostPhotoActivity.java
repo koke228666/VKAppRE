@@ -114,7 +114,7 @@ public class PostPhotoActivity extends Activity {
             for (String file : this.files) {
                 tasks.add(new AlbumPhotoUploadTask(this, file, album.id, album.oid, "", false));
             }
-            PendingIntent pIntent = PendingIntent.getActivity(this, 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/album" + album.oid + "_" + album.id)), 0);
+            PendingIntent pIntent = PendingIntent.getActivity(this, 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/album" + album.oid + "_" + album.id)), 0);
             Upload.start(this, new BatchUploadTask(this, tasks, getString(R.string.uploading_photo), getString(R.string.photos_upload_ok), getString(R.string.photos_upload_ok_long), pIntent));
             this.aid = album.id;
             finish();

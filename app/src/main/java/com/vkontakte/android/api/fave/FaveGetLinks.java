@@ -20,7 +20,7 @@ public class FaveGetLinks extends ListAPIRequest<UserProfile> {
                 profile.firstName = p.getString(PlusShare.KEY_CONTENT_DEEP_LINK_METADATA_DESCRIPTION);
                 profile.lastName = p.getString("url");
                 if (!profile.lastName.startsWith("http")) {
-                    profile.lastName = "http://vk.com" + profile.lastName;
+                    profile.lastName = "http://openvk.xyz" + profile.lastName;
                 }
                 profile.fullName = p.getString("title");
                 profile.photo = p.getString(Global.displayDensity > 1.0f ? "photo_100" : "photo_50");

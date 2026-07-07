@@ -227,7 +227,7 @@ public class PostViewFragment extends VKFragment implements OnRefreshListener, S
             if (item.repostType == 2) {
                 type = "video";
             }
-            PostViewFragment.this.startActivity(new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/" + type + item.uid + "_" + item.origID)));
+            PostViewFragment.this.startActivity(new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/" + type + item.uid + "_" + item.origID)));
         }
     };
     private boolean canBanUsers = false;
@@ -700,15 +700,15 @@ public class PostViewFragment extends VKFragment implements OnRefreshListener, S
                 startActivityForResult(intent, EDIT_REQUEST);
             }
         } else if (item.getItemId() == R.id.copy_link) {
-            String ln = "http://vk.com/";
+            String ln = "http://openvk.xyz/";
             if (this.e.type == 0) {
-                ln = "http://vk.com/wall";
+                ln = "http://openvk.xyz/wall";
             } else if (this.e.type == 2) {
-                ln = "http://vk.com/video";
+                ln = "http://openvk.xyz/video";
             } else if (this.e.type == 1) {
-                ln = "http://vk.com/photo";
+                ln = "http://openvk.xyz/photo";
             } else if (this.e.type == 4) {
-                ln = "http://vk.com/topic";
+                ln = "http://openvk.xyz/topic";
             }
             String ln2 = ln + this.e.ownerID + "_" + this.e.postID;
             ClipboardManager cm = (ClipboardManager) getActivity().getSystemService("clipboard");
@@ -722,7 +722,7 @@ public class PostViewFragment extends VKFragment implements OnRefreshListener, S
             if (this.e.retweetType == 2) {
                 type = "video";
             }
-            getActivity().startActivity(new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/" + type + this.e.retweetUID + "_" + this.e.retweetOrigId)));
+            getActivity().startActivity(new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/" + type + this.e.retweetUID + "_" + this.e.retweetOrigId)));
         } else if (item.getItemId() == R.id.attach) {
             this.commentBar.openAttachMenu(53, 0, getActivity().getActionBar().getHeight() - Global.scale(12.0f), R.drawable.attach_dropdown);
         } else if (item.getItemId() == R.id.report) {

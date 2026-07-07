@@ -70,7 +70,7 @@ public class BarcodeShareFragment extends DialogFragment implements DecodeResult
             Map<EncodeHintType, Object> hints = new HashMap<>();
             hints.put(EncodeHintType.MARGIN, 0);
             QRCodeWriter writer = new QRCodeWriter();
-            BitMatrix matrix = writer.encode("http://vk.com/id" + Global.uid, BarcodeFormat.QR_CODE, 180, 180, hints);
+            BitMatrix matrix = writer.encode("http://openvk.xyz/id" + Global.uid, BarcodeFormat.QR_CODE, 180, 180, hints);
             int[] pixels = new int[matrix.getWidth() * matrix.getHeight()];
             Bitmap bitmap = Bitmap.createBitmap(matrix.getWidth(), matrix.getHeight(), Bitmap.Config.ARGB_8888);
             for (int i = 0; i < matrix.getHeight(); i++) {

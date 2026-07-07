@@ -1475,7 +1475,7 @@ public class Messages {
 
     public static Intent getShortcutIntent(UserProfile profile) {
         Bitmap icon = createShortcutIcon(profile.photo);
-        Intent sIntent = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/write" + profile.uid));
+        Intent sIntent = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/write" + profile.uid));
         sIntent.addFlags(DriveFile.MODE_READ_ONLY);
         Intent intent = new Intent("com.android.launcher.action.INSTALL_SHORTCUT");
         intent.putExtra("android.intent.extra.shortcut.INTENT", sIntent);

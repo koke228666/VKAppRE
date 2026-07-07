@@ -255,7 +255,7 @@ public class SendActivity extends Activity {
 
     private void sendAudio() {
         AudioUploadTask task = new AudioUploadTask(this, getIntent().getParcelableExtra("android.intent.extra.STREAM").toString());
-        task.setDoneNotification(getString(R.string.audio_upload_ok), getString(R.string.audio_upload_ok_long), PendingIntent.getActivity(this, 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/audio")), 0));
+        task.setDoneNotification(getString(R.string.audio_upload_ok), getString(R.string.audio_upload_ok_long), PendingIntent.getActivity(this, 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/audio")), 0));
         Upload.start(this, task);
     }
 
@@ -320,7 +320,7 @@ public class SendActivity extends Activity {
             DocumentUploadTask task = new DocumentUploadTask(this, uri.toString(), Global.uid, false);
             tasks.add(task);
         }
-        BatchUploadTask batch = new BatchUploadTask(this, tasks, getString(tasks.size() > 1 ? R.string.uploading_document_multiple : R.string.uploading_document), getString(tasks.size() > 1 ? R.string.doc_upload_ok_multiple : R.string.doc_upload_ok), getString(tasks.size() > 1 ? R.string.doc_upload_ok_multiple_long : R.string.doc_upload_ok_long), PendingIntent.getActivity(this, 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/docs" + Global.uid)), 0));
+        BatchUploadTask batch = new BatchUploadTask(this, tasks, getString(tasks.size() > 1 ? R.string.uploading_document_multiple : R.string.uploading_document), getString(tasks.size() > 1 ? R.string.doc_upload_ok_multiple : R.string.doc_upload_ok), getString(tasks.size() > 1 ? R.string.doc_upload_ok_multiple_long : R.string.doc_upload_ok_long), PendingIntent.getActivity(this, 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/docs" + Global.uid)), 0));
         Upload.start(this, batch);
         finish();
     }
@@ -383,7 +383,7 @@ public class SendActivity extends Activity {
             for (Uri file : uris) {
                 tasks.add(new AlbumPhotoUploadTask(this, file.toString(), album.id, album.oid, "", false));
             }
-            PendingIntent pIntent = PendingIntent.getActivity(this, 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/album" + album.oid + "_" + album.id)), 0);
+            PendingIntent pIntent = PendingIntent.getActivity(this, 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/album" + album.oid + "_" + album.id)), 0);
             Upload.start(this, new BatchUploadTask(this, tasks, getString(R.string.uploading_photo), getString(R.string.photos_upload_ok), getString(R.string.photos_upload_ok_long), pIntent));
             finish();
         }
@@ -443,7 +443,7 @@ public class SendActivity extends Activity {
             @Override // android.content.DialogInterface.OnClickListener
             public void onClick(DialogInterface dialog, int which) {
                 int ownerID = SendActivity.this.getIntent().getIntExtra("owner_id", Global.uid);
-                PendingIntent intent = PendingIntent.getActivity(SendActivity.this, 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/videos" + ownerID)), 0);
+                PendingIntent intent = PendingIntent.getActivity(SendActivity.this, 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/videos" + ownerID)), 0);
                 VideoUploadTask task = new VideoUploadTask(SendActivity.this, SendActivity.this.getIntent().getParcelableExtra("android.intent.extra.STREAM").toString(), titleEdit.getText().toString(), descrEdit.getText().toString(), false, ownerID, true);
                 task.setDoneNotification(SendActivity.this.getString(R.string.video_upload_ok), SendActivity.this.getString(R.string.video_upload_ok_long), intent);
                 Upload.start(SendActivity.this, task);

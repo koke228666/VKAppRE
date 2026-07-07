@@ -38,7 +38,7 @@ public class RepostPostDisplayItem extends PostDisplayItem {
                 if (RepostPostDisplayItem.this.repostType == 2) {
                     type = "video";
                 }
-                Intent intent = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/" + type + RepostPostDisplayItem.this.uid + "_" + RepostPostDisplayItem.this.origID));
+                Intent intent = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/" + type + RepostPostDisplayItem.this.uid + "_" + RepostPostDisplayItem.this.origID));
                 v.getContext().startActivity(intent);
             }
         };

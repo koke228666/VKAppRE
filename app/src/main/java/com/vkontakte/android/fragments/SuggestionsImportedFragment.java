@@ -74,7 +74,7 @@ public class SuggestionsImportedFragment extends SuggestionsFragment {
         this.service = getArguments().getInt("service", 0);
         if (this.service == 2) {
             this.fbDialogBuilder = new FacebookDialog.MessageDialogBuilder(getActivity())
-                                   .setLink("http://vk.com/join")
+                                   .setLink("http://openvk.xyz/join")
                                    .setPicture("https://pp.vk.me/c424830/v424830492/6800/4W_bSTYHBEY.jpg")
                                    .setName(getString(R.string.app_name))
                                    .setDescription(getString(R.string.invitation))

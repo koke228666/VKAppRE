@@ -362,7 +362,7 @@ public class PhotoViewerFragment extends VKFragment implements PhotoView.Navigat
             }).setNegativeButton(R.string.no, (DialogInterface.OnClickListener) null).show();
         }
         if (item.getItemId() == R.id.copy_link) {
-            String ln = "http://vk.com/photo" + this.curPhoto.ownerID + "_" + this.curPhoto.id;
+            String ln = "http://openvk.xyz/photo" + this.curPhoto.ownerID + "_" + this.curPhoto.id;
             ClipboardManager cm = (ClipboardManager) getActivity().getSystemService("clipboard");
             cm.setText(ln);
             Toast.makeText(getActivity(), R.string.link_copied, 0).show();
@@ -389,7 +389,7 @@ public class PhotoViewerFragment extends VKFragment implements PhotoView.Navigat
             if (getArguments().getInt("from_album", 0) == this.curPhoto.albumID && getArguments().getInt("from_album_oid", 0) == this.curPhoto.ownerID) {
                 getActivity().finish();
             } else {
-                startActivity(new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/album" + this.curPhoto.ownerID + "_" + this.curPhoto.albumID)));
+                startActivity(new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/album" + this.curPhoto.ownerID + "_" + this.curPhoto.albumID)));
             }
         }
         if (item.getItemId() == R.id.report) {

@@ -98,7 +98,7 @@ public class RepostAttachment extends Attachment implements ImageAttachment {
         v.setOnClickListener(new View.OnClickListener() { // from class: com.vkontakte.android.RepostAttachment.2
             @Override // android.view.View.OnClickListener
             public void onClick(View v2) {
-                Intent intent = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/wall" + RepostAttachment.this.ownerID + "_" + RepostAttachment.this.postID));
+                Intent intent = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/wall" + RepostAttachment.this.ownerID + "_" + RepostAttachment.this.postID));
                 v2.getContext().startActivity(intent);
             }
         });

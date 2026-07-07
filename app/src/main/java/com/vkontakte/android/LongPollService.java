@@ -973,7 +973,7 @@ public class LongPollService extends Service implements Runnable {
                 senderProfile.fullName = string;
                 senderProfile.firstName = string;
                 senderProfile.lastName = "";
-                senderProfile.photo = "http://vk.com/images/camera_100.gif";
+                senderProfile.photo = "http://openvk.xyz/images/camera_100.gif";
             }
             intent2.putExtra("sender_profile", senderProfile);
             intent2.putExtra(EXTRA_PEER_ID, peer);

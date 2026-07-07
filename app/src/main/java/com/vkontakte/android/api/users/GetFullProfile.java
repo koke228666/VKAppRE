@@ -345,7 +345,7 @@ public class GetFullProfile extends APIRequest<GetFullProfile.Result> {
                         l.photo = jl.optString(Global.displayDensity > 1.0f ? "photo_100" : "photo_50", null);
                         if (l.photo == null) {
                             int size = Global.displayDensity > 1.0f ? 100 : 50;
-                            l.photo = l.url.contains("//vk.com/") ? "http://vk.com/images/lnkinner" + size + ".gif" : "http://vk.com/images/lnkouter" + size + ".gif";
+                            l.photo = l.url.contains("//openvk.xyz/") ? "http://openvk.xyz/images/lnkinner" + size + ".gif" : "http://vk.com/images/lnkouter" + size + ".gif";
                         }
                         ep.links.add(l);
                     }

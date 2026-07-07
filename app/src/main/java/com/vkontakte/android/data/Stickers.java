@@ -434,7 +434,7 @@ public class Stickers {
     }
 
     public static String getBaseURL(int pack) {
-        return VKApplication.context.getSharedPreferences("stickers", 0).getString("base_url" + pack, "http://vk.com/images/store/stickers/" + pack);
+        return VKApplication.context.getSharedPreferences("stickers", 0).getString("base_url" + pack, "http://openvk.xyz/images/store/stickers/" + pack);
     }
 
     public static String[] getTabIcon(int pack) {

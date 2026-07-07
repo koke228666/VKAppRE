@@ -488,15 +488,15 @@ public abstract class PostListFragment extends PreloadingListFragment<NewsEntry>
             hideSource(e);
         }
         if ("link".equals(act)) {
-            String ln = "http://vk.com/";
+            String ln = "http://openvk.xyz/";
             if (e.type == 0) {
-                ln = "http://vk.com/wall";
+                ln = "http://openvk.xyz/wall";
             } else if (e.type == 2) {
-                ln = "http://vk.com/video";
+                ln = "http://openvk.xyz/video";
             } else if (e.type == 1) {
-                ln = "http://vk.com/photo";
+                ln = "http://openvk.xyz/photo";
             } else if (e.type == 4) {
-                ln = "http://vk.com/topic";
+                ln = "http://openvk.xyz/topic";
             }
             String ln2 = ln + e.ownerID + "_" + e.postID;
             ClipboardManager cm = (ClipboardManager) getActivity().getSystemService("clipboard");
@@ -511,7 +511,7 @@ public abstract class PostListFragment extends PreloadingListFragment<NewsEntry>
             if (e.retweetType == 2) {
                 type = "video";
             }
-            getActivity().startActivity(new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/" + type + e.retweetUID + "_" + e.retweetOrigId)));
+            getActivity().startActivity(new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/" + type + e.retweetUID + "_" + e.retweetOrigId)));
         }
         if ("edit".equals(act)) {
             if (e.flag(32)) {
@@ -728,7 +728,7 @@ public abstract class PostListFragment extends PreloadingListFragment<NewsEntry>
                                     Navigate.to("WebViewFragment", args, getActivity());
                                 } else {
                                     Intent intent3 = new Intent("android.intent.action.VIEW", Uri.parse(ad.link));
-                                    if (ad.link.contains("//vk.com")) {
+                                    if (ad.link.contains("//openvk.xyz")) {
                                         intent3.setComponent(new ComponentName(getActivity(), (Class<?>) LinkRedirActivity.class));
                                     }
                                     startActivity(intent3);
@@ -768,7 +768,7 @@ public abstract class PostListFragment extends PreloadingListFragment<NewsEntry>
                     return;
                 }
                 if (e.type == 5) {
-                    startActivity(new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/wall" + e.ownerID + "_" + e.extra.getInt("parent_post") + "?reply=" + e.postID)));
+                    startActivity(new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/wall" + e.ownerID + "_" + e.extra.getInt("parent_post") + "?reply=" + e.postID)));
                     return;
                 }
                 Bundle args3 = new Bundle();

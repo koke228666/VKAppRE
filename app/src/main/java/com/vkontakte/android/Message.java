@@ -407,7 +407,7 @@ public class Message implements Parcelable {
             m.time = jm.getInt("date");
             m.setText(jm.getString("body"));
             m.username = names.containsKey(Integer.valueOf(m.sender)) ? names.get(Integer.valueOf(m.sender)) : "DELETED";
-            m.userphoto = photos.containsKey(Integer.valueOf(m.sender)) ? photos.get(Integer.valueOf(m.sender)) : "http://vk.com/images/camera_c.gif";
+            m.userphoto = photos.containsKey(Integer.valueOf(m.sender)) ? photos.get(Integer.valueOf(m.sender)) : "http://openvk.xyz/images/camera_c.gif";
             m.attachments = new ArrayList<>();
             if (jm.has("attachments")) {
                 JSONArray atts = jm.getJSONArray("attachments");

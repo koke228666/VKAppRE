@@ -49,7 +49,7 @@ public class APIController {
 
     static {
         API_DEBUG = PreferenceManager.getDefaultSharedPreferences(VKApplication.context).getBoolean("__dbg_api", false) || Global.uid == 25719408;
-        API_URL = PreferenceManager.getDefaultSharedPreferences(VKApplication.context).getString("apiHost", "api.vk.com") + "/method/";
+        API_URL = PreferenceManager.getDefaultSharedPreferences(VKApplication.context).getString("apiHost", "openvk.xyz") + "/method/";
         validation = new Semaphore(1, true);
         requestCounter = 0;
         counterResetTime = System.currentTimeMillis();

@@ -468,7 +468,7 @@ public class PhotoAlbumsFragment extends BaseListFragment<PhotoAlbum> {
     public void copyLink(int pos) {
         PhotoAlbum a = this.albums.get(pos);
         ClipboardManager cm = (ClipboardManager) getActivity().getSystemService("clipboard");
-        cm.setText("http://vk.com/album" + a.oid + "_" + a.id);
+        cm.setText("http://openvk.xyz/album" + a.oid + "_" + a.id);
         Toast.makeText(getActivity(), R.string.link_copied, 0).show();
     }
 

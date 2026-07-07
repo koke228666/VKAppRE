@@ -41,7 +41,7 @@ public class Auth {
     public static int REAUTH_ERROR_NETWORK = 1;
     public static int REAUTH_SUCCESS = 0;
     public static String lastError = "";
-    private static final String OAUTH_URL = "https://" + PreferenceManager.getDefaultSharedPreferences(VKApplication.context).getString("oauthHost", "oauth.vk.com") + "/token";
+    private static final String OAUTH_URL = "https://" + PreferenceManager.getDefaultSharedPreferences(VKApplication.context).getString("oauthHost", "openvk.xyz") + "/token";
 
     public interface AuthResultReceiver {
         void authDone(int i, HashMap<String, String> map);

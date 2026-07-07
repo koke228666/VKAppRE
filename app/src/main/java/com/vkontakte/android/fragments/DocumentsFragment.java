@@ -234,7 +234,7 @@ public class DocumentsFragment extends PreloadingListFragment<Document> {
             for (Parcelable p : docs) {
                 PendingDocumentAttachment att = (PendingDocumentAttachment) p;
                 DocumentUploadTask task = new DocumentUploadTask(getActivity(), att.url, this.ownerID, false);
-                task.setDoneNotification(getString(R.string.doc_upload_ok), getString(R.string.doc_upload_ok_long), PendingIntent.getActivity(getActivity(), 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/docs" + this.ownerID)), 0));
+                task.setDoneNotification(getString(R.string.doc_upload_ok), getString(R.string.doc_upload_ok_long), PendingIntent.getActivity(getActivity(), 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/docs" + this.ownerID)), 0));
                 Upload.start(getActivity(), task);
             }
         }

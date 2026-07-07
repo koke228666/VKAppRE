@@ -50,7 +50,7 @@ public class LinkParser {
                         LinkSpan span2 = new LinkSpan("vkontakte://search/" + matcher2.group());
                         result.setSpan(span2, matcher2.start(), matcher2.end(), 0);
                     } else {
-                        LinkSpan span3 = new LinkSpan("vkontakte://vk.com/" + matcher2.group(2) + "/" + Uri.encode(matcher2.group(1).substring(1)));
+                        LinkSpan span3 = new LinkSpan("vkontakte://openvk.xyz/" + matcher2.group(2) + "/" + Uri.encode(matcher2.group(1).substring(1)));
                         result.setSpan(span3, matcher2.start(), matcher2.end(), 0);
                     }
                 }
@@ -60,7 +60,7 @@ public class LinkParser {
             Matcher matcher3 = MENTIONS_PATTERN.matcher(in);
             int offset = 0;
             while (matcher3.find()) {
-                LinkSpan span4 = new LinkSpan("vkontakte://vk.com/" + matcher3.group(1));
+                LinkSpan span4 = new LinkSpan("vkontakte://openvk.xyz/" + matcher3.group(1));
                 result = result.replace(matcher3.start() - offset, matcher3.end() - offset, (CharSequence) matcher3.group(2));
                 result.setSpan(span4, matcher3.start() - offset, (matcher3.start() - offset) + matcher3.group(2).length(), 0);
                 offset += matcher3.group().length() - matcher3.group(2).length();

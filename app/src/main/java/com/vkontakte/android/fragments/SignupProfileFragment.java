@@ -308,10 +308,10 @@ public class SignupProfileFragment extends VKFragment {
             int link = Integer.parseInt(getLink());
             switch (link) {
                 case 1:
-                    SignupProfileFragment.this.startTermsFragment(String.format("http://m.vk.com/terms?api_view=1&lang=%s", Global.getDeviceLang()));
+                    SignupProfileFragment.this.startTermsFragment(String.format("https://openvk.xyz/terms?api_view=1&lang=%s", Global.getDeviceLang()));
                     break;
                 case 2:
-                    SignupProfileFragment.this.startTermsFragment(String.format("http://m.vk.com/privacy?api_view=1&lang=%s", Global.getDeviceLang()));
+                    SignupProfileFragment.this.startTermsFragment(String.format("https://openvk.xyz/privacy?api_view=1&lang=%s", Global.getDeviceLang()));
                     break;
             }
         }

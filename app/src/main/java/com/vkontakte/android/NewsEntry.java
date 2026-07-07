@@ -390,9 +390,9 @@ public class NewsEntry implements Parcelable {
                     int oid = repost.getInt("owner_id");
                     if ("reply".equals(repost.optString("post_type"))) {
                         int oid2 = repost.getInt("from_id");
-                        this.attachments.add(new RepostAttachment(repost.getInt("owner_id"), repost.getInt("reply_post_id"), repost.getInt("date"), names.containsKey(Integer.valueOf(oid2)) ? names.get(Integer.valueOf(oid2)) : "DELETED", photos.containsKey(Integer.valueOf(oid2)) ? photos.get(Integer.valueOf(oid2)) : "http://vk.com/images/question_a.gif", 5));
+                        this.attachments.add(new RepostAttachment(repost.getInt("owner_id"), repost.getInt("reply_post_id"), repost.getInt("date"), names.containsKey(Integer.valueOf(oid2)) ? names.get(Integer.valueOf(oid2)) : "DELETED", photos.containsKey(Integer.valueOf(oid2)) ? photos.get(Integer.valueOf(oid2)) : "http://openvk.xyz/images/question_a.gif", 5));
                     } else {
-                        this.attachments.add(new RepostAttachment(oid, repost.getInt("id"), repost.getInt("date"), names.containsKey(Integer.valueOf(oid)) ? names.get(Integer.valueOf(oid)) : "DELETED", photos.containsKey(Integer.valueOf(oid)) ? photos.get(Integer.valueOf(oid)) : "http://vk.com/images/question_a.gif", 0));
+                        this.attachments.add(new RepostAttachment(oid, repost.getInt("id"), repost.getInt("date"), names.containsKey(Integer.valueOf(oid)) ? names.get(Integer.valueOf(oid)) : "DELETED", photos.containsKey(Integer.valueOf(oid)) ? photos.get(Integer.valueOf(oid)) : "http://openvk.xyz/images/question_a.gif", 0));
                     }
                 }
                 if (origPost.has("post_source")) {
@@ -402,7 +402,7 @@ public class NewsEntry implements Parcelable {
             }
             if (this.text != null) {
                 if (this.type == 4) {
-                    this.displayablePreviewText = stripUnderlines((Spannable) Html.fromHtml(VKApplication.context.getResources().getString(R.string.feed_comments_topic) + " <a href='http://vk.com'>" + this.text + "</a>"));
+                    this.displayablePreviewText = stripUnderlines((Spannable) Html.fromHtml(VKApplication.context.getResources().getString(R.string.feed_comments_topic) + " <a href='http://openvk.xyz'>" + this.text + "</a>"));
                     this.flags |= 16;
                 } else {
                     this.displayablePreviewText = Global.replaceEmoji(LinkParser.truncatePost(LinkParser.parseLinks(this.text)));
@@ -993,7 +993,7 @@ public class NewsEntry implements Parcelable {
         deserializeExtras(values.getAsString("extra"));
         layoutThumbs();
         if (this.type == 4) {
-            this.displayablePreviewText = stripUnderlines((Spannable) Html.fromHtml(VKApplication.context.getResources().getString(R.string.feed_comments_topic) + " <a href='http://vk.com'>" + this.text + "</a>"));
+            this.displayablePreviewText = stripUnderlines((Spannable) Html.fromHtml(VKApplication.context.getResources().getString(R.string.feed_comments_topic) + " <a href='http://openvk.xyz'>" + this.text + "</a>"));
             this.flags |= 16;
         } else {
             this.displayablePreviewText = Global.replaceEmoji(LinkParser.truncatePost(LinkParser.parseLinks(this.text)));

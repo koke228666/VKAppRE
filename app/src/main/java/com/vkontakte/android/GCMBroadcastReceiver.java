@@ -257,7 +257,7 @@ public class GCMBroadcastReceiver extends BroadcastReceiver {
                             String fullName = extras.containsKey("from_name") ? extras.getString("from_name") : user.fullName;
                             Intent intent6 = new Intent(context, (Class<?>) LinkRedirActivity.class);
                             intent6.setAction("fdsafdsafdsafdasfdsafasfdfdsaf");
-                            intent6.setData(Uri.parse("vkontakte://vk.com/apps?from_notification=1"));
+                            intent6.setData(Uri.parse("vkontakte://openvk.xyz/apps?from_notification=1"));
                             intent6.addFlags(DriveFile.MODE_READ_ONLY);
                             if ("request".equals(ckey)) {
                                 if (extras.containsKey("text") && extras.getString("text").trim().length() > 0) {
@@ -317,7 +317,7 @@ public class GCMBroadcastReceiver extends BroadcastReceiver {
                             UserProfile user2 = users2.get(0);
                             Intent intent7 = new Intent(context, (Class<?>) LinkRedirActivity.class);
                             intent7.setAction("gfhdjsklhdfjsk");
-                            intent7.setData(Uri.parse("vkontakte://vk.com/feed?section=notifications"));
+                            intent7.setData(Uri.parse("vkontakte://openvk.xyz/feed?section=notifications"));
                             intent7.addFlags(DriveFile.MODE_READ_ONLY);
                             String text6 = context.getResources().getString(user2.f ? R.string.new_gift_notification_f : R.string.new_gift_notification_m);
                             Bitmap photo2 = ImageCache.get(user2.photo);
@@ -524,7 +524,7 @@ public class GCMBroadcastReceiver extends BroadcastReceiver {
                         }
                         int uid5 = Integer.parseInt(extras.getString("from_id"));
                         extras.getString("object");
-                        Intent intent9 = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/feed?section=notifications"));
+                        Intent intent9 = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/feed?section=notifications"));
                         int count = Integer.parseInt(extras.getString("likes_count"));
                         intent9.addFlags(DriveFile.MODE_READ_ONLY);
                         if (count == 1) {
@@ -552,7 +552,7 @@ public class GCMBroadcastReceiver extends BroadcastReceiver {
                         final boolean isMention = "mention".equals(extras.getString("type"));
                         ArrayList<Integer> al = new ArrayList<>();
                         al.add(Integer.valueOf(uid6));
-                        final Intent intent10 = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/feed?section=notifications"));
+                        final Intent intent10 = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/feed?section=notifications"));
                         intent10.addFlags(DriveFile.MODE_READ_ONLY);
                         final String place = extras.getString("place");
                         final int replyID = extras.containsKey("reply_id") ? Integer.parseInt(extras.getString("reply_id")) : 0;
@@ -640,7 +640,7 @@ public class GCMBroadcastReceiver extends BroadcastReceiver {
         Integer.parseInt(extras.getString("from_id"));
         String object = extras.getString("object");
         int count = Integer.parseInt(extras.getString("likes_count"));
-        Intent intent = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/feed?section=notifications"));
+        Intent intent = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/feed?section=notifications"));
         intent.addFlags(DriveFile.MODE_READ_ONLY);
         int res = count > 1 ? R.string.like_notification_multi_post : R.string.like_notification_post;
         if (object.matches("photo[0-9-]+_[0-9]+")) {

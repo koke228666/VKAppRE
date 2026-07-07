@@ -18,7 +18,7 @@ public class ActivityUtils {
     public static void setBeamLink(Activity act, String link) {
         NfcAdapter nfc;
         if (Build.VERSION.SDK_INT >= 14 && (nfc = NfcAdapter.getDefaultAdapter(act)) != null) {
-            NdefMessage msg = new NdefMessage(new NdefRecord[]{NdefRecord.createUri(Uri.parse("http://m.vk.com/" + link))});
+            NdefMessage msg = new NdefMessage(new NdefRecord[]{NdefRecord.createUri(Uri.parse("https://openvk.xyz/" + link))});
             nfc.setNdefPushMessage(msg, act, new Activity[0]);
         }
     }

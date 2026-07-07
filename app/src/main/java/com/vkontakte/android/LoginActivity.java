@@ -71,7 +71,7 @@ public class LoginActivity extends VKActivity {
             finish();
         }
         if (requestCode == 203 && resultCode == 1) {
-            openBrowser("https://oauth.vk.com/restore?scope=nohttps,all&client_id=2274003&client_secret=hHbZxrka2uZ6jB1inYsH");
+            openBrowser("https://openvk.xyz/restore?scope=nohttps,all&client_id=2274003&client_secret=hHbZxrka2uZ6jB1inYsH");
         }
         if (requestCode == AUTH_RESULT) {
             if (resultCode == -1) {

@@ -156,16 +156,16 @@ public class LinkRedirActivity extends Activity {
             finish();
             return;
         }
-        if (uri.getHost().equals("vkontakte.ru") || uri.getHost().equals("vk.com") || uri.getHost().equals("m.vk.com") || uri.getScheme().equals("vkontakte")) {
+        if (uri.getHost().equals("vkontakte.ru") || uri.getHost().equals("openvk.xyz") || uri.getHost().equals("openvk.xyz") || uri.getScheme().equals("vkontakte")) {
             String path = uri.getPath();
             boolean notDomain = false;
             if (uri.getQueryParameter("z") != null) {
                 path = "/" + uri.getQueryParameter("z").split("\\/")[0];
-                url = uri.getScheme() + "://vk.com" + path;
+                url = uri.getScheme() + "://openvk.xyz" + path;
                 notDomain = true;
             } else if (uri.getQueryParameter("w") != null) {
                 path = "/" + uri.getQueryParameter("w").split("\\/")[0];
-                url = uri.getScheme() + "://vk.com" + path;
+                url = uri.getScheme() + "://openvk.xyz" + path;
                 notDomain = true;
             }
             if (path.equals("/away") || path.equals("/away.php")) {
@@ -770,8 +770,8 @@ public class LinkRedirActivity extends Activity {
                 return;
             }
         }
-        if (!"vk.com".equals(uri.getAuthority()) && !"m.vk.com".equals(uri.getAuthority()) && !"vkontakte.ru".equals(uri.getAuthority()) && !getIntent().getBooleanExtra("no_browser", false)) {
-            startActivity(new Intent("android.intent.action.VIEW", new Uri.Builder().scheme(VKApplication.context.getSharedPreferences(null, 0).getBoolean("forceHTTPS", false) ? "https" : "http").authority("m.vk.com").path("/away").appendQueryParameter(GiftSendFragment.Extra.To, uri.toString()).appendQueryParameter("utf", AppEventsConstants.EVENT_PARAM_VALUE_YES).build()));
+        if (!"openvk.xyz".equals(uri.getAuthority()) && !"openvk.xyz".equals(uri.getAuthority()) && !"vkontakte.ru".equals(uri.getAuthority()) && !getIntent().getBooleanExtra("no_browser", false)) {
+            startActivity(new Intent("android.intent.action.VIEW", new Uri.Builder().scheme(VKApplication.context.getSharedPreferences(null, 0).getBoolean("forceHTTPS", false) ? "https" : "http").authority("openvk.xyz").path("/away").appendQueryParameter(GiftSendFragment.Extra.To, uri.toString()).appendQueryParameter("utf", AppEventsConstants.EVENT_PARAM_VALUE_YES).build()));
         } else {
             openBrowser(uri);
         }
@@ -804,13 +804,13 @@ public class LinkRedirActivity extends Activity {
                 });
                 return;
             }
-            if ("vk.com".equals(uri.getAuthority()) || "m.vk.com".equals(uri.getAuthority()) || "vkontakte.ru".equals(uri.getAuthority())) {
+            if ("openvk.xyz".equals(uri.getAuthority()) || "openvk.xyz".equals(uri.getAuthority()) || "vkontakte.ru".equals(uri.getAuthority())) {
                 uri2 = uri.buildUpon().scheme(VKApplication.context.getSharedPreferences(null, 0).getBoolean("forceHTTPS", false) ? "https" : "http").build();
             } else {
-                uri2 = new Uri.Builder().scheme(VKApplication.context.getSharedPreferences(null, 0).getBoolean("forceHTTPS", false) ? "https" : "http").authority("m.vk.com").path("/away").appendQueryParameter(GiftSendFragment.Extra.To, uri.toString()).appendQueryParameter("utf", AppEventsConstants.EVENT_PARAM_VALUE_YES).build();
+                uri2 = new Uri.Builder().scheme(VKApplication.context.getSharedPreferences(null, 0).getBoolean("forceHTTPS", false) ? "https" : "http").authority("openvk.xyz").path("/away").appendQueryParameter(GiftSendFragment.Extra.To, uri.toString()).appendQueryParameter("utf", AppEventsConstants.EVENT_PARAM_VALUE_YES).build();
             }
             boolean unsupportedLink = false;
-            if (this.otherApp && ("vk.com".equals(uri.getHost()) || "m.vk.com".equals(uri.getHost()) || "vkontakte.ru".equals(uri.getHost()))) {
+            if (this.otherApp && ("openvk.xyz".equals(uri.getHost()) || "openvk.xyz".equals(uri.getHost()) || "vkontakte.ru".equals(uri.getHost()))) {
                 unsupportedLink = true;
                 runOnUiThread(new Runnable() { // from class: com.vkontakte.android.LinkRedirActivity.11
                     @Override // java.lang.Runnable

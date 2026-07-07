@@ -299,7 +299,7 @@ public abstract class AbsVideoListFragment extends PreloadingListFragment<VideoF
     /* JADX INFO: Access modifiers changed from: private */
     public void copyLink(VideoFile vf) {
         ClipboardManager cm = (ClipboardManager) getActivity().getSystemService("clipboard");
-        cm.setText("http://vk.com/video" + vf.oid + "_" + vf.vid);
+        cm.setText("http://openvk.xyz/video" + vf.oid + "_" + vf.vid);
         Toast.makeText(getActivity(), R.string.link_copied, 0).show();
     }
 

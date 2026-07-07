@@ -95,7 +95,7 @@ public class MainActivity extends VKActivity {
                         webView2.destroy();
                     }
                 });
-                webView.loadUrl("http://m.vk.com/counters.php");
+                webView.loadUrl("https://openvk.xyz/counters.php");
             } catch (Exception e) {
             }
             setTitleMarquee();

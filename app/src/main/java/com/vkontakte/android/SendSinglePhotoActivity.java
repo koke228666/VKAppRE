@@ -82,7 +82,7 @@ public class SendSinglePhotoActivity extends Activity {
         int albumID = getIntent().getIntExtra(Facebook.ATTRIBUTION_ID_COLUMN_NAME, 0);
         int ownerID = getIntent().getIntExtra("oid", 0);
         AlbumPhotoUploadTask task = new AlbumPhotoUploadTask(this, getIntent().getStringExtra("file"), albumID, ownerID, this.edit.getText().toString());
-        task.setDoneNotification(getString(R.string.photo_upload_ok), getString(R.string.photo_upload_ok_long), PendingIntent.getActivity(this, 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontekte://vk.com/album" + ownerID + "_" + albumID)), 0));
+        task.setDoneNotification(getString(R.string.photo_upload_ok), getString(R.string.photo_upload_ok_long), PendingIntent.getActivity(this, 0, new Intent("android.intent.action.VIEW", Uri.parse("vkontekte://openvk.xyz/album" + ownerID + "_" + albumID)), 0));
         Upload.start(this, task);
     }
 

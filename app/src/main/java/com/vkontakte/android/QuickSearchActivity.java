@@ -123,7 +123,7 @@ public class QuickSearchActivity extends Activity {
             @Override // android.widget.AdapterView.OnItemClickListener
             public void onItemClick(AdapterView<?> arg0, View vv, int pos, long id) {
                 if (id == 0) {
-                    Intent intent = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://vk.com/" + QuickSearchActivity.this.link));
+                    Intent intent = new Intent("android.intent.action.VIEW", Uri.parse("vkontakte://openvk.xyz/" + QuickSearchActivity.this.link));
                     QuickSearchActivity.this.startActivity(intent);
                 } else if (id == 2147483647L) {
                     Bundle args = new Bundle();
@@ -253,7 +253,7 @@ public class QuickSearchActivity extends Activity {
                             if (!QuickSearchActivity.this.link.matches("id[0-9]+") && !QuickSearchActivity.this.link.matches("club[0-9]+")) {
                                 UserProfile p = new UserProfile();
                                 p.fullName = QuickSearchActivity.this.getString(R.string.attach_link);
-                                p.university = "vk.com/" + QuickSearchActivity.this.link;
+                                p.university = "openvk.xyz/" + QuickSearchActivity.this.link;
                                 QuickSearchActivity.this.globalResults.add(p);
                             }
                         } else {
@@ -263,7 +263,7 @@ public class QuickSearchActivity extends Activity {
                                 QuickSearchActivity.this.link = matcher2.group(1);
                                 UserProfile p2 = new UserProfile();
                                 p2.fullName = QuickSearchActivity.this.getString(R.string.attach_link);
-                                p2.university = "vk.com/" + QuickSearchActivity.this.link;
+                                p2.university = "openvk.xyz/" + QuickSearchActivity.this.link;
                                 QuickSearchActivity.this.globalResults.add(p2);
                             }
                         }

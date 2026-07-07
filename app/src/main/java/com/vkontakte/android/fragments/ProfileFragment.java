@@ -1651,7 +1651,7 @@ public class ProfileFragment extends PostListFragment {
                 if (contact.user != null) {
                     this.infoItems.add(new InfoItem(1, contact.title, contact.user.fullName, contact.user.photo, "contact" + contact.user.uid));
                 } else {
-                    this.infoItems.add(new InfoItem(1, contact.title, contact.email, "http://vk.com/images/contact_50.gif", "mailto:" + contact.email));
+                    this.infoItems.add(new InfoItem(1, contact.title, contact.email, "http://openvk.xyz/images/contact_50.gif", "mailto:" + contact.email));
                 }
             }
         }
@@ -1976,13 +1976,13 @@ public class ProfileFragment extends PostListFragment {
     private void copyLink() {
         if (this.profile != null) {
             ClipboardManager cm = (ClipboardManager) getActivity().getSystemService("clipboard");
-            cm.setText("http://vk.com/" + this.profile.screenName);
+            cm.setText("http://openvk.xyz/" + this.profile.screenName);
             Toast.makeText(getActivity(), R.string.link_copied, 0).show();
         }
     }
 
     private void openInBrowser() {
-        startActivity(new Intent("android.intent.action.VIEW", Uri.parse("http://m.vk.com/" + this.profile.screenName)));
+        startActivity(new Intent("android.intent.action.VIEW", Uri.parse("https://openvk.xyz/" + this.profile.screenName)));
     }
 
     private void toggleBlacklist() {
@@ -2146,8 +2146,8 @@ public class ProfileFragment extends PostListFragment {
         if (this.uid >= 0 || this.profile.groupAccess == 0) {
             this.googleApiClient = new GoogleApiClient.Builder(getActivity()).addApi(AppIndex.APP_INDEX_API).build();
             this.googleApiClient.connect();
-            Uri appBaseUri = Uri.parse("android-app://com.vkontakte.android/vkontakte/m.vk.com/");
-            Uri webBaseUri = Uri.parse("http://vk.com/");
+            Uri appBaseUri = Uri.parse("android-app://com.vkontakte.android/vkontakte/openvk.xyz/");
+            Uri webBaseUri = Uri.parse("http://openvk.xyz/");
             ArrayList<AppIndexApi.AppIndexingLink> links = new ArrayList<>();
             String title = this.uid < 0 ? this.profile.profile.fullName : this.profile.profile.firstName + " " + this.profile.profile.lastName;
             this.indexingAppUri = appBaseUri.buildUpon().appendPath(this.profile.screenName).build();

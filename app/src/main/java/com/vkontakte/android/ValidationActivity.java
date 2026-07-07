@@ -36,7 +36,7 @@ public class ValidationActivity extends Activity {
             @Override // android.webkit.WebViewClient
             public boolean shouldOverrideUrlLoading(WebView view, String url) {
                 Uri uri = Uri.parse(url);
-                if ("oauth.vk.com".equals(uri.getHost()) && "/blank.html".equals(uri.getPath())) {
+                if ("openvk.xyz".equals(uri.getHost()) && "/blank.html".equals(uri.getPath())) {
                     Uri uri2 = Uri.parse(url.replace('#', '?'));
                     if (ValidationActivity.this.getIntent().getBooleanExtra("return_result", false)) {
                         if (uri2.getQueryParameter("success") != null && uri2.getQueryParameter("access_token") != null) {
@@ -87,7 +87,7 @@ public class ValidationActivity extends Activity {
             public void onPageFinished(WebView webView, String url) {
                 CookieSyncManager.getInstance().sync();
                 Uri uri = Uri.parse(url);
-                if (ValidationActivity.this.getIntent().hasExtra("phone") && "m.vk.com".equals(uri.getHost()) && "/restore".equals(uri.getPath()) && uri.getQueryParameter("rh") != null) {
+                if (ValidationActivity.this.getIntent().hasExtra("phone") && "openvk.xyz".equals(uri.getHost()) && "/restore".equals(uri.getPath()) && uri.getQueryParameter("rh") != null) {
                     ValidationActivity.this.webView.loadUrl("javascript:document.getElementsByTagName('input')[0].value='" + ValidationActivity.this.getIntent().getStringExtra("phone") + "';void(0);");
                     ValidationActivity.this.phoneEntered = true;
                 }

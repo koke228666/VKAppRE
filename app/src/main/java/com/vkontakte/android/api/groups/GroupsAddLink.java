@@ -29,7 +29,7 @@ public class GroupsAddLink extends APIRequest<UserProfile> {
             p.online = r.optInt("edit_title");
             if (p.photo == null) {
                 int size = Global.displayDensity > 1.0f ? 100 : 50;
-                p.photo = p.bdate.contains("//vk.com/") ? "http://vk.com/images/lnkinner" + size + ".gif" : "http://vk.com/images/lnkouter" + size + ".gif";
+                p.photo = p.bdate.contains("//openvk.xyz/") ? "http://openvk.xyz/images/lnkinner" + size + ".gif" : "http://openvk.xyz/images/lnkouter" + size + ".gif";
                 return p;
             }
             return p;
