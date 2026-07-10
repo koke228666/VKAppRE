@@ -87,7 +87,7 @@ public class PhotoAttachment extends Attachment implements ThumbAttachment, Imag
         this.accessKey = akey;
         this.postID = post;
         Image im = this.images.get("x");
-        if (im.width > 0 && im.height > 0) {
+        if (im != null && im.width > 0 && im.height > 0) {
             this.ratio = im.width / im.height;
         } else {
             this.ratio = -1.0f;
@@ -114,7 +114,7 @@ public class PhotoAttachment extends Attachment implements ThumbAttachment, Imag
         this.aid = _aid;
         this.descr = _descr;
         Image im = this.images.get("x");
-        if (im.width > 0 && im.height > 0) {
+        if (im != null && im.width > 0 && im.height > 0) {
             this.ratio = im.width / im.height;
         } else {
             this.ratio = -1.0f;
@@ -122,7 +122,7 @@ public class PhotoAttachment extends Attachment implements ThumbAttachment, Imag
         if (this.images.containsKey("x")) {
             this.srcBig = this.images.get(((Global.displayDensity > 1.0f || Global.isTablet) && this.images.containsKey("y")) ? "y" : "x").url;
         }
-        this.srcThumb = this.images.get("m").url;
+        this.srcThumb = this.images.get("m") != null ? this.images.get("m").url : "";
     }
 
     public PhotoAttachment(Photo photo) {
@@ -146,7 +146,7 @@ public class PhotoAttachment extends Attachment implements ThumbAttachment, Imag
             this.images.put(i.type + "", i);
         }
         Image im2 = this.images.get("x");
-        if (im2.width > 0 && im2.height > 0) {
+        if (im2 != null && im2.width > 0 && im2.height > 0) {
             this.ratio = im2.width / im2.height;
         } else {
             this.ratio = -1.0f;

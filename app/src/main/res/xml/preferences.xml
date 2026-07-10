@@ -34,6 +34,7 @@
     </PreferenceCategory>
     <PreferenceCategory android:title="@string/sett_other">
         <CheckBoxPreference android:title="@string/sett_safe_search" android:key="safeSearch" android:summary="@string/sett_safe_search_summary" android:defaultValue="true" />
+        <Preference android:title="ВК - отладка" android:key="debug" />
         <Preference android:title="@string/menu_about" android:key="about" />
     </PreferenceCategory>
 </PreferenceScreen>

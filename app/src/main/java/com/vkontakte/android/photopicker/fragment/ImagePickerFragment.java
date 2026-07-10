@@ -21,7 +21,7 @@ import android.widget.GridView;
 import android.widget.ListAdapter;
 import android.widget.ProgressBar;
 import android.widget.TextView;
-import com.vkontakte.android.photopicker.R;
+import com.vkontakte.android.R;
 import com.vkontakte.android.photopicker.adapter.ImagePickAdapter;
 import com.vkontakte.android.photopicker.controller.MainController;
 import com.vkontakte.android.photopicker.controller.SelectionContext;

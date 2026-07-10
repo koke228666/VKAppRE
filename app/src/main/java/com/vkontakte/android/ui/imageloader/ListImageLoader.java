@@ -34,6 +34,7 @@ public class ListImageLoader {
 
     public void loadRange(int start, int end) {
         try {
+            if (this.adapter == null) return;
             int start2 = Math.max(0, start);
             int end2 = Math.min(end, this.adapter.getCount() - 1);
             for (int i = start2; i <= end2; i++) {

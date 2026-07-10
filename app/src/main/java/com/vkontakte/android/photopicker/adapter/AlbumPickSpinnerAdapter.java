@@ -8,7 +8,7 @@ import android.widget.BaseAdapter;
 import android.widget.RelativeLayout;
 import android.widget.SpinnerAdapter;
 import android.widget.TextView;
-import com.vkontakte.android.photopicker.R;
+import com.vkontakte.android.R;
 import com.vkontakte.android.photopicker.core.Dp;
 import com.vkontakte.android.photopicker.core.ViewHolder;
 import com.vkontakte.android.photopicker.model.AlbumEntry;

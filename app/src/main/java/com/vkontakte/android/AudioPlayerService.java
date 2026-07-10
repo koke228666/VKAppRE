@@ -808,7 +808,7 @@ public class AudioPlayerService extends Service implements AudioPlayer.PositionL
 
     @Override // com.vkontakte.android.media.audio.AudioPlayer.PositionListener
     public void onPositionUpdate(int position) {
-        float p = position / this.player.getDuration();
+        float p = (float) position / (float) this.player.getDuration();
         if (this.playerCallback != null && this.playerCallback != null) {
             this.playerCallback.setPosition((int) (p * 1000.0f), position);
         }

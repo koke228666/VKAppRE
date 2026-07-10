@@ -341,7 +341,7 @@ public class Analytics {
                 r1 = move-exception
                 goto Lb0
             */
-            throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.data.Analytics.EventBuilder.addParam(java.lang.String, java.lang.Object):com.vkontakte.android.data.Analytics$EventBuilder");
+            return this;
         }
 
         public EventBuilder collapse() {

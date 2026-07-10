@@ -17,7 +17,7 @@ import android.widget.Button;
 import android.widget.RelativeLayout;
 import android.widget.Spinner;
 import android.widget.SpinnerAdapter;
-import com.vkontakte.android.photopicker.R;
+import com.vkontakte.android.R;
 import com.vkontakte.android.photopicker.adapter.AlbumPickSpinnerAdapter;
 import com.vkontakte.android.photopicker.controller.MainController;
 import com.vkontakte.android.photopicker.controller.SelectionContext;

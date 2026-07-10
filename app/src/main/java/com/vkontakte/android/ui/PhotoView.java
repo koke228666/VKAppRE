@@ -356,8 +356,8 @@ public class PhotoView extends View implements GestureDetector.OnGestureListener
 
     /* JADX INFO: Access modifiers changed from: private */
     public void updateScale(boolean changed) {
-        float iratio = this.texture.cropWidth / this.texture.cropHeight;
-        float sratio = this.viewportW / this.viewportH;
+        float iratio = this.texture.cropHeight == 0 ? 0.0f : (float) this.texture.cropWidth / this.texture.cropHeight;
+        float sratio = this.viewportH == 0 ? 0.0f : (float) this.viewportW / this.viewportH;
         if (iratio > sratio || this.fitBySmallestSide) {
             float fw = this.viewportW;
             float fh = this.viewportH;
@@ -365,11 +365,11 @@ public class PhotoView extends View implements GestureDetector.OnGestureListener
                 fw -= this.limitX * 2;
                 fh -= this.limitY * 2;
             }
-            this.minScale = fw / this.texture.cropWidth;
-            this.maxScale = fh / this.texture.cropHeight;
+            this.minScale = this.texture.cropWidth == 0 ? 1.0f : fw / this.texture.cropWidth;
+            this.maxScale = this.texture.cropHeight == 0 ? 1.0f : fh / this.texture.cropHeight;
         } else {
-            this.minScale = this.viewportH / this.texture.cropHeight;
-            this.maxScale = this.viewportW / this.texture.cropWidth;
+            this.minScale = this.texture.cropHeight == 0 ? 1.0f : (float) this.viewportH / this.texture.cropHeight;
+            this.maxScale = this.texture.cropWidth == 0 ? 1.0f : (float) this.viewportW / this.texture.cropWidth;
         }
         if (this.maxScale < 3.0f) {
             this.maxScale = 3.0f;
@@ -390,11 +390,11 @@ public class PhotoView extends View implements GestureDetector.OnGestureListener
         }
         if (this.texture2 != null && (this.texture2.loaded || this.texture2.thumb)) {
             float iratio2 = i2w / i2h;
-            float sratio2 = this.viewportW / this.viewportH;
+            float sratio2 = this.viewportH == 0 ? 0.0f : (float) this.viewportW / this.viewportH;
             if (iratio2 > sratio2) {
-                this.scaleNext = this.viewportW / i2w;
+                this.scaleNext = (float) this.viewportW / i2w;
             } else {
-                this.scaleNext = this.viewportH / i2h;
+                this.scaleNext = (float) this.viewportH / i2h;
             }
         }
         Log.d(TAG, "Update scale, min=" + this.minScale + ", max=" + this.maxScale + ", next=" + this.scaleNext + ", current=" + this.scale);
@@ -402,8 +402,8 @@ public class PhotoView extends View implements GestureDetector.OnGestureListener
 
     /* JADX INFO: Access modifiers changed from: private */
     public void updateMinMax(float scale) {
-        float iratio = this.texture.cropWidth / this.texture.cropHeight;
-        float sratio = this.viewportW / this.viewportH;
+        float iratio = this.texture.cropHeight == 0 ? 0.0f : (float) this.texture.cropWidth / this.texture.cropHeight;
+        float sratio = this.viewportH == 0 ? 0.0f : (float) this.viewportW / this.viewportH;
         if (iratio > sratio) {
             if (scale > this.minScale || this.fitBySmallestSide) {
                 this.maxX = Math.round(((this.texture.cropWidth * scale) / 2.0f) - ((this.viewportW / 2.0f) - this.limitX));
@@ -457,7 +457,7 @@ public class PhotoView extends View implements GestureDetector.OnGestureListener
                 if (PhotoView.this.inAnimDone && PhotoView.this.outAnimDone) {
                     canvas.translate(PhotoView.this.translateX, PhotoView.this.translateY);
                     if (System.currentTimeMillis() - PhotoView.this.animStartTime < PhotoView.this.animDuration) {
-                        float a = (System.currentTimeMillis() - PhotoView.this.animStartTime) / PhotoView.this.animDuration;
+                        float a = (float) (System.currentTimeMillis() - PhotoView.this.animStartTime) / (float) PhotoView.this.animDuration;
                         float ai = PhotoView.this.itrp.getInterpolation(a);
                         canvas.translate((PhotoView.this.animTx - PhotoView.this.translateX) * ai, (PhotoView.this.animTy - PhotoView.this.translateY) * ai);
                         invalidate();
@@ -489,14 +489,16 @@ public class PhotoView extends View implements GestureDetector.OnGestureListener
                 if (d != null) {
                     int w = ((r - l) - getPaddingLeft()) - getPaddingRight();
                     int h = ((b - t) - getPaddingTop()) - getPaddingBottom();
-                    float sr = w / h;
-                    float tr = d.getIntrinsicWidth() / d.getIntrinsicHeight();
-                    if (sr < tr) {
-                        float scale = w / d.getIntrinsicWidth();
-                        PhotoView.this.thumbView.layout(getPaddingLeft(), Math.round((h / 2) - ((d.getIntrinsicHeight() * scale) / 2.0f)) + getPaddingTop(), w, Math.round((h / 2) + ((d.getIntrinsicHeight() * scale) / 2.0f)) + getPaddingTop());
-                    } else {
-                        float scale2 = h / d.getIntrinsicHeight();
-                        PhotoView.this.thumbView.layout(Math.round((w / 2) - ((d.getIntrinsicWidth() * scale2) / 2.0f)) + getPaddingLeft(), getPaddingTop(), Math.round((w / 2) + ((d.getIntrinsicWidth() * scale2) / 2.0f)), getPaddingTop() + h);
+                    if (h > 0 && d.getIntrinsicHeight() > 0 && d.getIntrinsicWidth() > 0) {
+                        float sr = (float) w / h;
+                        float tr = (float) d.getIntrinsicWidth() / d.getIntrinsicHeight();
+                        if (sr < tr) {
+                            float scale = (float) w / d.getIntrinsicWidth();
+                            PhotoView.this.thumbView.layout(getPaddingLeft(), Math.round((h / 2) - ((d.getIntrinsicHeight() * scale) / 2.0f)) + getPaddingTop(), w, Math.round((h / 2) + ((d.getIntrinsicHeight() * scale) / 2.0f)) + getPaddingTop());
+                        } else {
+                            float scale2 = (float) h / d.getIntrinsicHeight();
+                            PhotoView.this.thumbView.layout(Math.round((w / 2) - ((d.getIntrinsicWidth() * scale2) / 2.0f)) + getPaddingLeft(), getPaddingTop(), Math.round((w / 2) + ((d.getIntrinsicWidth() * scale2) / 2.0f)), getPaddingTop() + h);
+                        }
                     }
                 }
             }
@@ -775,26 +777,38 @@ public class PhotoView extends View implements GestureDetector.OnGestureListener
             @Override // android.view.ViewTreeObserver.OnPreDrawListener
             public boolean onPreDraw() {
                 PhotoView.this.thumbView.getViewTreeObserver().removeOnPreDrawListener(this);
+                int viewWidth = PhotoView.this.thumbView.getWidth();
+                int viewHeight = PhotoView.this.thumbView.getHeight();
+                int rectWidth = rect.width();
+                int rectHeight = rect.height();
+                
+                if (viewWidth <= 0 || viewHeight <= 0 || rectWidth <= 0 || rectHeight <= 0) {
+                    PhotoView.this.overlay.setBackgroundDrawable(null);
+                    PhotoView.this.inAnimDone = true;
+                    PhotoView.this.invalidate();
+                    return true;
+                }
+
                 int[] pos = {0, 0};
                 PhotoView.this.thumbView.getLocationOnScreen(pos);
-                float scaleX = rect.width() / PhotoView.this.thumbView.getWidth();
-                float scaleY = rect.height() / PhotoView.this.thumbView.getHeight();
-                float transX = (rect.left - pos[0]) + (PhotoView.this.getPaddingLeft() / 2);
-                float transY = (rect.top - pos[1]) + (PhotoView.this.getPaddingTop() / 2);
+                float scaleX = (float) rectWidth / viewWidth;
+                float scaleY = (float) rectHeight / viewHeight;
+                float transX = (rect.left - pos[0]) + ((float) PhotoView.this.getPaddingLeft() / 2.0f);
+                float transY = (rect.top - pos[1]) + ((float) PhotoView.this.getPaddingTop() / 2.0f);
                 float scale = Math.max(scaleX, scaleY);
-                float tRatio = rect.width() / rect.height();
-                float ivRatio = PhotoView.this.thumbView.getWidth() / PhotoView.this.thumbView.getHeight();
+                float tRatio = (float) rectWidth / rectHeight;
+                float ivRatio = (float) viewWidth / viewHeight;
                 int clipV = 0;
                 int clipH = 0;
                 if (tRatio != ivRatio) {
                     if (tRatio > ivRatio) {
-                        float th = PhotoView.this.thumbView.getHeight() * scale;
-                        clipV = Math.round(((th - rect.height()) / 2.0f) / scale);
-                        transY -= (th - rect.height()) / 2.0f;
+                        float th = viewHeight * scale;
+                        clipV = Math.round(((th - rectHeight) / 2.0f) / scale);
+                        transY -= (th - rectHeight) / 2.0f;
                     } else {
-                        float tw = PhotoView.this.thumbView.getWidth() * scale;
-                        clipH = Math.round(((tw - rect.width()) / 2.0f) / scale);
-                        transX -= (tw - rect.width()) / 2.0f;
+                        float tw = viewWidth * scale;
+                        clipH = Math.round(((tw - rectWidth) / 2.0f) / scale);
+                        transX -= (tw - rectWidth) / 2.0f;
                     }
                 }
                 int clipV2 = Math.max(0, clipV);
@@ -856,24 +870,46 @@ public class PhotoView extends View implements GestureDetector.OnGestureListener
             PhotoView.this.overlay.setBackgroundDrawable(PhotoView.this.windowBg);
             PhotoView.this.outAnimDone = false;
             PhotoView.this.invalidate();
+            
+            int viewWidth = PhotoView.this.thumbView.getWidth();
+            int viewHeight = PhotoView.this.thumbView.getHeight();
+            int rectWidth = this.val$rect.width();
+            int rectHeight = this.val$rect.height();
+            
+            if (viewWidth <= 0 || viewHeight <= 0 || rectWidth <= 0 || rectHeight <= 0) {
+                PhotoView.this.post(new Runnable() {
+                    @Override
+                    public void run() {
+                        PhotoView.this.overlay.setBackgroundDrawable(null);
+                        PhotoView.this.thumbView.setVisibility(8);
+                        PhotoView.this.inAnimDone = true;
+                        PhotoView.this.invalidate();
+                        if (AnonymousClass5.this.val$after != null) {
+                            AnonymousClass5.this.val$after.run();
+                        }
+                    }
+                });
+                return true;
+            }
+
             int[] pos = {0, 0};
             PhotoView.this.thumbView.getLocationOnScreen(pos);
-            float scaleX = this.val$rect.width() / PhotoView.this.thumbView.getWidth();
-            float scaleY = this.val$rect.height() / PhotoView.this.thumbView.getHeight();
+            float scaleX = (float) rectWidth / viewWidth;
+            float scaleY = (float) rectHeight / viewHeight;
             float transX = this.val$rect.left - pos[0];
             float transY = this.val$rect.top - pos[1];
             float scale = Math.max(scaleX, scaleY);
-            float tRatio = this.val$rect.width() / this.val$rect.height();
-            float ivRatio = PhotoView.this.thumbView.getWidth() / PhotoView.this.thumbView.getHeight();
+            float tRatio = (float) rectWidth / rectHeight;
+            float ivRatio = (float) viewWidth / viewHeight;
             int clipV = 0;
             int clipH = 0;
             if (tRatio != ivRatio) {
                 if (tRatio > ivRatio) {
-                    float th = PhotoView.this.thumbView.getHeight() * scale;
+                    float th = viewHeight * scale;
                     clipV = Math.round(((th - this.val$rect.height()) / 2.0f) / scale);
                     transY -= (th - this.val$rect.height()) / 2.0f;
                 } else {
-                    float tw = PhotoView.this.thumbView.getWidth() * scale;
+                    float tw = viewWidth * scale;
                     clipH = Math.round(((tw - this.val$rect.width()) / 2.0f) / scale);
                     transX -= (tw - this.val$rect.width()) / 2.0f;
                 }
@@ -1251,15 +1287,6 @@ public class PhotoView extends View implements GestureDetector.OnGestureListener
     public void onDraw(Canvas c) {
         float aty;
         if (this.inAnimDone && this.outAnimDone) {
-            if (this.thumbRect != null) {
-                int[] f = {0, 0};
-                getLocationOnScreen(f);
-                c.save();
-                c.translate(0.0f, -f[1]);
-                c.clipRect(0, getPaddingTop(), c.getWidth(), c.getHeight() - getPaddingBottom());
-                c.drawRect(this.thumbRect, this.bgPaint);
-                c.restore();
-            }
             c.save();
             c.translate((((getWidth() - getPaddingLeft()) - getPaddingRight()) / 2) + getPaddingLeft(), (((getHeight() - getPaddingTop()) - getPaddingBottom()) / 2) + getPaddingTop());
             float f2 = this.translateY;
@@ -1267,7 +1294,7 @@ public class PhotoView extends View implements GestureDetector.OnGestureListener
                 if (!this.scroller.isFinished()) {
                     this.scroller.abortAnimation();
                 }
-                float a = (System.currentTimeMillis() - this.animStartTime) / this.animDuration;
+                float a = (float) (System.currentTimeMillis() - this.animStartTime) / (float) this.animDuration;
                 float ai = this.itrp.getInterpolation(a);
                 float ts = this.scale + ((this.animScale - this.scale) * ai);
                 float tx = (this.translateX + ((this.animTx - this.translateX) * ai)) / ts;

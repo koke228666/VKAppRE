@@ -22,7 +22,9 @@ public class WallLike extends APIRequest<WallLike.Result> {
             str = add ? "likes.add" : "likes.delete";
         }
         if (type == 0) {
-            param("owner_id", oid).param("post_id", pid);
+            // param("owner_id", oid).param("post_id", pid);
+            // openvk requirement
+            param("owner_id", oid).param("item_id", pid).param("type", "post");
             if (add && pub) {
                 param("need_publish", 1);
             }

@@ -1,5 +1,6 @@
 package com.vkontakte.android.fragments;
 
+import android.content.Context;
 import android.app.Activity;
 import android.app.ProgressDialog;
 import android.content.DialogInterface;
@@ -23,6 +24,7 @@ import com.facebook.internal.AnalyticsEvents;
 import com.vkontakte.android.Auth;
 import com.vkontakte.android.C2DM;
 import com.vkontakte.android.ChangePasswordActivity;
+import com.vkontakte.android.DebugPrefsActivity;
 import com.vkontakte.android.Log;
 import com.vkontakte.android.LongPollService;
 import com.vkontakte.android.MainActivity;
@@ -134,6 +136,15 @@ public class SettingsFragment extends PreferenceFragment {
         if (!getActivity().getSharedPreferences(null, 0).getBoolean("allow_buy_votes", false)) {
             ((PreferenceCategory) findPreference("cat_account")).removePreference(pref7);
         }
+        findPreference("debug").setOnPreferenceClickListener(new Preference.OnPreferenceClickListener() {
+            @Override // android.preference.Preference.OnPreferenceClickListener
+            public boolean onPreferenceClick(Preference preference) {
+                Intent intent = new Intent(getActivity(), (Class<?>) DebugPrefsActivity.class);
+                intent.addFlags(268435456);
+                startActivity(intent);
+                return true;
+            }
+        });
         findPreference("about").setOnPreferenceClickListener(new Preference.OnPreferenceClickListener() { // from class: com.vkontakte.android.fragments.SettingsFragment.10
             @Override // android.preference.Preference.OnPreferenceClickListener
             public boolean onPreferenceClick(Preference preference) {

@@ -41,6 +41,9 @@ public class FrameworkAudioPlayer extends AudioPlayer {
                 if (isCached && !buggyPlayer) {
                     AudioCache.updatePlayTime(oid, aid);
                     this.player.setDataSource(new File(Environment.getExternalStorageDirectory(), ".vkontakte/cache/audio/" + oid + "_" + aid).getAbsolutePath());
+                } else if (NetworkStateReceiver.isConnected()) {
+                    this.player.setDataSource(url);
+                /*
                 } else if ((enableCache && AudioPlayerService.isEnoughSpaceToCache()) || (buggyPlayer && isCached)) {
                     if (isCached) {
                         this.player.setOnBufferingUpdateListener(null);
@@ -50,8 +53,7 @@ public class FrameworkAudioPlayer extends AudioPlayer {
                         this.player.setDataSource("http://127.0.0.1:48329/" + u);
                     } catch (Exception e) {
                     }
-                } else if (NetworkStateReceiver.isConnected()) {
-                    this.player.setDataSource(url);
+                */
                 } else {
                     return;
                 }

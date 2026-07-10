@@ -521,7 +521,7 @@ public class FriendRequestsFragment extends BaseListFragment<Object> implements 
                 r1 = 0
                 goto Lf
             */
-            throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.fragments.FriendRequestsFragment.FriendRequestsAdapter.getItemId(int, int):long");
+            return 0L;
         }
 
         @Override // com.vkontakte.android.ui.MultiSectionAdapter

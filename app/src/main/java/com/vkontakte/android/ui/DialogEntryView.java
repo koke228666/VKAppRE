@@ -172,7 +172,8 @@ public class DialogEntryView extends View {
             Method dump skipped, instruction units count: 299
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.ui.DialogEntryView.setData(com.vkontakte.android.DialogEntry):void");
+
+
     }
 
     public void setImages(Bitmap bitmap, int which) {

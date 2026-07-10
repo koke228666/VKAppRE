@@ -254,7 +254,7 @@ public class CircularByteBuffer {
                 r3.<init>(r4)
                 throw r3
             */
-            throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.media.audio.CircularByteBuffer.CircularByteBufferInputStream.read():int");
+            return -1;
         }
 
         @Override // java.io.InputStream
@@ -359,7 +359,7 @@ public class CircularByteBuffer {
                 r5.<init>(r6)
                 throw r5
             */
-            throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.media.audio.CircularByteBuffer.CircularByteBufferInputStream.read(byte[], int, int):int");
+            return -1;
         }
 
         @Override // java.io.InputStream
@@ -461,7 +461,7 @@ public class CircularByteBuffer {
                 r5.<init>(r6)
                 throw r5
             */
-            throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.media.audio.CircularByteBuffer.CircularByteBufferInputStream.skip(long):long");
+            return 0L;
         }
     }
 

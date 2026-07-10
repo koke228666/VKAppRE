@@ -168,15 +168,43 @@ public class Photo implements Parcelable {
                 this.isLiked = obj.getJSONObject("likes").getInt("user_likes") == 1;
             }
             this.canComment = obj.optInt("can_comment", 1) == 1;
-            JSONArray sizes = obj.getJSONArray("sizes");
-            for (int i = 0; i < sizes.length(); i++) {
-                JSONObject size = sizes.getJSONObject(i);
-                Image img = new Image();
-                img.height = size.getInt("height");
-                img.width = size.getInt("width");
-                img.type = size.getString("type").charAt(0);
-                img.url = size.getString("src");
-                this.sizes.add(img);
+            if (obj.has("sizes")) {
+                JSONArray sizes = obj.getJSONArray("sizes");
+                for (int i = 0; i < sizes.length(); i++) {
+                    JSONObject size = sizes.getJSONObject(i);
+                    Image img = new Image();
+                    img.height = size.optInt("height", 0);
+                    img.width = size.optInt("width", 0);
+                    img.type = size.getString("type").charAt(0);
+                    img.url = size.has("src") ? size.getString("src") : size.optString("url", "");
+                    this.sizes.add(img);
+                }
+                if (this.sizes.size() > 0) {
+                    Image largest = this.sizes.get(this.sizes.size() - 1);
+                    this.fullURL = largest.url;
+                    this.thumbURL = this.sizes.get(0).url;
+                }
+            } else {
+                String[] sizeKeys = {"s", "m", "x", "o", "p", "q", "r", "y", "z"};
+                String[] jsonKeys = {"photo_75", "photo_130", "photo_604", "photo_807", "photo_1280", "photo_2560", "photo_75", "photo_130", "photo_604"};
+                for (int i = 0; i < sizeKeys.length && i < jsonKeys.length; i++) {
+                    if (obj.has(jsonKeys[i])) {
+                        String url = obj.optString(jsonKeys[i], "");
+                        if (url.length() > 0) {
+                            Image img = new Image();
+                            img.type = sizeKeys[i].charAt(0);
+                            img.url = url;
+                            img.width = obj.optInt("width", 0);
+                            img.height = obj.optInt("height", 0);
+                            this.sizes.add(img);
+                        }
+                    }
+                }
+                if (this.sizes.size() > 0) {
+                    Image largest = this.sizes.get(this.sizes.size() - 1);
+                    this.fullURL = largest.url;
+                    this.thumbURL = this.sizes.get(0).url;
+                }
             }
             if (obj.has("lat") && obj.has("long")) {
                 this.lat = obj.getDouble("lat");

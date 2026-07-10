@@ -95,7 +95,7 @@ final class CrashReportPersister {
             Method dump skipped, instruction units count: 540
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
-        throw new UnsupportedOperationException("Method not decompiled: org.acra.CrashReportPersister.load(java.io.Reader):org.acra.collector.CrashReportData");
+        return null;
     }
 
     private void dumpString(StringBuilder buffer, String string, boolean key) {

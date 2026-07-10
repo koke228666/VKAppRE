@@ -53,13 +53,16 @@ public abstract class MultiSectionAdapter extends BaseAdapter implements PinnedH
                 idx++;
                 prevIdx = idx;
                 idx += getItemCount(i);
-                if (item >= prevIdx) {
+                if (item >= prevIdx && item < idx) {
+                    result[0] = i;
+                    result[1] = item - prevIdx;
+                    break;
                 }
                 i++;
             } else {
                 prevIdx = idx;
                 idx += getItemCount(i);
-                if (item >= prevIdx || item >= idx || prevIdx == idx) {
+                if (item >= idx || prevIdx == idx) {
                     i++;
                 } else {
                     result[0] = i;

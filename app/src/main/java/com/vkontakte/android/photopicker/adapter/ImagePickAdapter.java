@@ -13,7 +13,7 @@ import android.widget.FrameLayout;
 import android.widget.GridView;
 import android.widget.ImageView;
 import android.widget.TextView;
-import com.vkontakte.android.photopicker.R;
+import com.vkontakte.android.R;
 import com.vkontakte.android.photopicker.controller.SelectionContext;
 import com.vkontakte.android.photopicker.core.AppContext;
 import com.vkontakte.android.photopicker.core.Dp;

@@ -348,7 +348,7 @@ public class CustomSlidingDrawer extends ViewGroup {
             Method dump skipped, instruction units count: 310
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.ui.CustomSlidingDrawer.onTouchEvent(android.view.MotionEvent):boolean");
+        return false;
     }
 
     private void animateClose(int position) {
@@ -468,7 +468,8 @@ public class CustomSlidingDrawer extends ViewGroup {
             r6.mAnimatedVelocity = r4
             goto L33
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.ui.CustomSlidingDrawer.performFling(int, float, boolean):void");
+
+
     }
 
     private void prepareTracking(int position) {

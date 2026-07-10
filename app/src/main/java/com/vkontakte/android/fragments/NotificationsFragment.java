@@ -306,7 +306,7 @@ public class NotificationsFragment extends PreloadingListFragment<NotificationEn
                 Method dump skipped, instruction units count: 3462
                 To view this dump change 'Code comments level' option to 'DEBUG'
             */
-            throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.fragments.NotificationsFragment.NotificationsAdapter.getView(int, android.view.View, android.view.ViewGroup):android.view.View");
+            return null;
         }
     }
 

@@ -9,7 +9,7 @@ import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import com.vkontakte.android.photopicker.R;
+import com.vkontakte.android.R;
 import com.vkontakte.android.photopicker.core.Dp;
 
 /* JADX INFO: loaded from: classes.dex */

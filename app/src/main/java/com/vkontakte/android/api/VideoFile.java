@@ -93,7 +93,7 @@ public class VideoFile implements Parcelable {
             this.oid = jv.getInt("owner_id");
             this.title = jv.getString("title");
             this.descr = jv.getString(PlusShare.KEY_CONTENT_DEEP_LINK_METADATA_DESCRIPTION);
-            this.duration = jv.getInt("duration");
+            this.duration = jv.optInt("duration", 0);
             this.urlThumb = jv.optString("photo_130", jv.optString("thumb", jv.optString("image")));
             this.urlBigThumb = jv.optString("photo_640", jv.optString("photo_320", jv.optString("image_medium")));
             this.date = jv.getInt("date");

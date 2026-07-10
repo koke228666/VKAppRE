@@ -100,6 +100,6 @@ public class WallAddComment extends APIRequest<Integer> {
             r1 = 0
             goto L18
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.api.wall.WallAddComment.parse(org.json.JSONObject):java.lang.Integer");
+        return null;
     }
 }

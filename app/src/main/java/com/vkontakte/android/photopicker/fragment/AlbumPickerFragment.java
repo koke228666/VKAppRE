@@ -12,7 +12,7 @@ import android.widget.AdapterView;
 import android.widget.GridView;
 import android.widget.ListAdapter;
 import android.widget.TextView;
-import com.vkontakte.android.photopicker.R;
+import com.vkontakte.android.R;
 import com.vkontakte.android.photopicker.adapter.AlbumPickAdapter;
 import com.vkontakte.android.photopicker.controller.MainController;
 import com.vkontakte.android.photopicker.events.NotificationCenter;

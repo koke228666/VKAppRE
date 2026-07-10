@@ -86,7 +86,7 @@
         <flag name="inside" value="0x0" />
         <flag name="outside" value="0x1" />
     </attr>
-    <attr name="ptrProgressBarHeight" format="dimension|reference" />
+    <attr name="ptrProgressBarHeight" format="reference|dimension" />
     <attr name="ptrPullText" format="string|reference" />
     <attr name="ptrRefreshingText" format="string|reference" />
     <attr name="ptrReleaseText" format="string|reference" />

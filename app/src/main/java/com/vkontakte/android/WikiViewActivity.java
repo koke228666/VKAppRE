@@ -285,7 +285,7 @@ public class WikiViewActivity extends Activity {
                 Method dump skipped, instruction units count: 223
                 To view this dump change 'Code comments level' option to 'DEBUG'
             */
-            throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.WikiViewActivity.WebClient.shouldOverrideUrlLoading(android.webkit.WebView, java.lang.String):boolean");
+            return false;
         }
 
         @Override // android.webkit.WebViewClient

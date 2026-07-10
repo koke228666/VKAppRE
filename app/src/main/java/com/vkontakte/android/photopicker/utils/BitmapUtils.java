@@ -11,7 +11,7 @@ import android.graphics.Matrix;
 import android.graphics.Paint;
 import android.graphics.RectF;
 import android.net.Uri;
-import com.vkontakte.android.photopicker.R;
+import com.vkontakte.android.R;
 import com.vkontakte.android.photopicker.core.AppContext;
 import com.vkontakte.android.photopicker.core.Dp;
 import com.vkontakte.android.photopicker.core.Logger;

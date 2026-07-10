@@ -365,7 +365,8 @@ public class NewsItemView extends RelativeLayout implements ViewTreeObserver.OnP
             Method dump skipped, instruction units count: 497
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.NewsItemView.updateInfoLine():void");
+
+
     }
 
     public void setOnInfoUpdateListener(OnInfoUpdateListener l) {

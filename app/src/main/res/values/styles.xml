@@ -242,8 +242,8 @@
     </style>
     <style name="Widget.VK.PtrHeader" parent="@android:style/Widget">
         <item name="ptrProgressBarColor">#ffffff</item>
-        <item name="ptrProgressBarStyle">inside</item>
         <item name="ptrProgressBarHeight">3.0dp</item>
+        <item name="ptrProgressBarStyle">inside</item>
     </style>
     <style name="ampm_label">
         <item name="android:textSize">@dimen/ampm_label_size</item>

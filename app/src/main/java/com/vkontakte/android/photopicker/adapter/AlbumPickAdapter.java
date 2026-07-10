@@ -9,7 +9,7 @@ import android.view.ViewGroup;
 import android.widget.BaseAdapter;
 import android.widget.FrameLayout;
 import android.widget.TextView;
-import com.vkontakte.android.photopicker.R;
+import com.vkontakte.android.R;
 import com.vkontakte.android.photopicker.core.Dp;
 import com.vkontakte.android.photopicker.core.ViewHolder;
 import com.vkontakte.android.photopicker.model.AlbumEntry;

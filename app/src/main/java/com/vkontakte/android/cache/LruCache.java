@@ -144,7 +144,8 @@ public class LruCache<K, V> {
             r6.entryRemoved(r3, r0, r2, r4)
             goto L0
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.cache.LruCache.trimToSize(int):void");
+
+
     }
 
     public final V remove(K key) {

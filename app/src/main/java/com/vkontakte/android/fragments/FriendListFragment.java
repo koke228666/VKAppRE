@@ -818,7 +818,7 @@ public class FriendListFragment extends VKFragment implements OnRefreshListener 
                 r0 = move-exception
                 goto Lf
             */
-            throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.fragments.FriendListFragment.FriendsAdapter.isSectionHeaderVisible(int):boolean");
+            return false;
         }
 
         @Override // android.widget.SectionIndexer

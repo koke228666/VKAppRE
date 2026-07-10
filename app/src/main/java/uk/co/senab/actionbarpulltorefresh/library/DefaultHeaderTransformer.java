@@ -207,12 +207,12 @@ public class DefaultHeaderTransformer extends HeaderTransformer {
         int spbStyleRes;
         TypedArray styleAttrs = obtainStyledAttrsFromThemeAttr(activity, R.attr.ptrHeaderStyle, R.styleable.PullToRefreshHeader);
         if (this.mContentLayout != null) {
-            int height = styleAttrs.getDimensionPixelSize(1, getActionBarSize(activity));
+            int height = styleAttrs.getDimensionPixelSize(R.styleable.PullToRefreshHeader_ptrHeaderHeight, getActionBarSize(activity));
             this.mContentLayout.getLayoutParams().height = height;
             this.mContentLayout.requestLayout();
         }
-        if (styleAttrs.hasValue(0)) {
-            bg = styleAttrs.getDrawable(0);
+        if (styleAttrs.hasValue(R.styleable.PullToRefreshHeader_ptrHeaderBackground)) {
+            bg = styleAttrs.getDrawable(R.styleable.PullToRefreshHeader_ptrHeaderBackground);
         } else {
             bg = getActionBarBackground(activity);
         }
@@ -223,27 +223,27 @@ public class DefaultHeaderTransformer extends HeaderTransformer {
             }
         }
         Context abContext = headerView.getContext();
-        int titleTextStyle = styleAttrs.getResourceId(2, getActionBarTitleStyle(abContext));
+        int titleTextStyle = styleAttrs.getResourceId(R.styleable.PullToRefreshHeader_ptrHeaderTitleTextAppearance, getActionBarTitleStyle(abContext));
         if (titleTextStyle != 0) {
             this.mHeaderTextView.setTextAppearance(abContext, titleTextStyle);
         }
-        if (styleAttrs.hasValue(3)) {
-            this.mProgressDrawableColor = styleAttrs.getColor(3, this.mProgressDrawableColor);
+        if (styleAttrs.hasValue(R.styleable.PullToRefreshHeader_ptrProgressBarColor)) {
+            this.mProgressDrawableColor = styleAttrs.getColor(R.styleable.PullToRefreshHeader_ptrProgressBarColor, this.mProgressDrawableColor);
         }
-        this.mProgressBarStyle = styleAttrs.getInt(4, 1);
-        if (styleAttrs.hasValue(5)) {
-            this.mProgressBarHeight = styleAttrs.getDimensionPixelSize(5, this.mProgressBarHeight);
+        this.mProgressBarStyle = styleAttrs.getInt(R.styleable.PullToRefreshHeader_ptrProgressBarStyle, 1);
+        if (styleAttrs.hasValue(R.styleable.PullToRefreshHeader_ptrProgressBarHeight)) {
+            this.mProgressBarHeight = styleAttrs.getDimensionPixelSize(R.styleable.PullToRefreshHeader_ptrProgressBarHeight, this.mProgressBarHeight);
         }
-        if (styleAttrs.hasValue(6)) {
-            this.mPullRefreshLabel = styleAttrs.getString(6);
+        if (styleAttrs.hasValue(R.styleable.PullToRefreshHeader_ptrPullText)) {
+            this.mPullRefreshLabel = styleAttrs.getString(R.styleable.PullToRefreshHeader_ptrPullText);
         }
-        if (styleAttrs.hasValue(7)) {
-            this.mRefreshingLabel = styleAttrs.getString(7);
+        if (styleAttrs.hasValue(R.styleable.PullToRefreshHeader_ptrRefreshingText)) {
+            this.mRefreshingLabel = styleAttrs.getString(R.styleable.PullToRefreshHeader_ptrRefreshingText);
         }
-        if (styleAttrs.hasValue(8)) {
-            this.mReleaseLabel = styleAttrs.getString(8);
+        if (styleAttrs.hasValue(R.styleable.PullToRefreshHeader_ptrReleaseText)) {
+            this.mReleaseLabel = styleAttrs.getString(R.styleable.PullToRefreshHeader_ptrReleaseText);
         }
-        if (styleAttrs.hasValue(9) && (spbStyleRes = styleAttrs.getResourceId(9, 0)) != 0) {
+        if (styleAttrs.hasValue(R.styleable.PullToRefreshHeader_ptrSmoothProgressBarStyle) && (spbStyleRes = styleAttrs.getResourceId(R.styleable.PullToRefreshHeader_ptrSmoothProgressBarStyle, 0)) != 0) {
             this.mHeaderProgressBar.applyStyle(spbStyleRes);
         }
         styleAttrs.recycle();

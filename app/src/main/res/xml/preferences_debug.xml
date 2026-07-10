@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PreferenceScreen
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <EditTextPreference android:title="Домен API" android:key="apiHost" android:defaultValue="api.vk.com" />
-    <EditTextPreference android:title="Домен OAuth" android:key="oauthHost" android:defaultValue="oauth.vk.com" />
+    <EditTextPreference android:title="Домен API" android:key="apiHost" android:defaultValue="openvk.xyz" />
+    <EditTextPreference android:title="Домен OAuth" android:key="oauthHost" android:defaultValue="openvk.xyz" />
     <CheckBoxPreference android:title="Логирование API" android:key="__dbg_api" android:defaultValue="false" />
     <CheckBoxPreference android:title="Логирование LongPoll" android:key="__dbg_longpoll" android:defaultValue="false" />
     <Preference android:title="Запись логов в файл" android:key="logToFile" android:summary="До полного перезапуска приложения" />

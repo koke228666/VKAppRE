@@ -517,48 +517,23 @@ public class BoardTopicViewFragment extends VKFragment implements ListImageLoade
             Code decompiled incorrectly, please refer to instructions dump.
             To view partially-correct code enable 'Show inconsistent code' option in preferences
         */
-        public java.lang.String getImageURL(int r5, int r6) {
-            /*
-                r4 = this;
-                switch(r6) {
-                    case 0: goto L31;
-                    default: goto L3;
+        public String getImageURL(int item, int image) {
+            try {
+                if (image == 0) {
+                    return ((BoardComment) BoardTopicViewFragment.this.comments.get(item)).userPhoto;
                 }
-            L3:
-                r1 = 0
-                com.vkontakte.android.fragments.BoardTopicViewFragment r2 = com.vkontakte.android.fragments.BoardTopicViewFragment.this     // Catch: java.lang.Exception -> L40
-                java.util.ArrayList r2 = com.vkontakte.android.fragments.BoardTopicViewFragment.access$600(r2)     // Catch: java.lang.Exception -> L40
-                java.lang.Object r2 = r2.get(r5)     // Catch: java.lang.Exception -> L40
-                com.vkontakte.android.api.board.BoardComment r2 = (com.vkontakte.android.api.board.BoardComment) r2     // Catch: java.lang.Exception -> L40
-                java.util.ArrayList<com.vkontakte.android.Attachment> r2 = r2.attachments     // Catch: java.lang.Exception -> L40
-                java.util.Iterator r2 = r2.iterator()     // Catch: java.lang.Exception -> L40
-            L16:
-                boolean r3 = r2.hasNext()     // Catch: java.lang.Exception -> L40
-                if (r3 == 0) goto L41
-                java.lang.Object r0 = r2.next()     // Catch: java.lang.Exception -> L40
-                com.vkontakte.android.Attachment r0 = (com.vkontakte.android.Attachment) r0     // Catch: java.lang.Exception -> L40
-                boolean r3 = r0 instanceof com.vkontakte.android.ImageAttachment     // Catch: java.lang.Exception -> L40
-                if (r3 == 0) goto L16
-                int r1 = r1 + 1
-                if (r1 != r6) goto L16
-                com.vkontakte.android.ImageAttachment r0 = (com.vkontakte.android.ImageAttachment) r0     // Catch: java.lang.Exception -> L40
-                java.lang.String r2 = r0.getImageURL()     // Catch: java.lang.Exception -> L40
-            L30:
-                return r2
-            L31:
-                com.vkontakte.android.fragments.BoardTopicViewFragment r2 = com.vkontakte.android.fragments.BoardTopicViewFragment.this     // Catch: java.lang.Exception -> L40
-                java.util.ArrayList r2 = com.vkontakte.android.fragments.BoardTopicViewFragment.access$600(r2)     // Catch: java.lang.Exception -> L40
-                java.lang.Object r2 = r2.get(r5)     // Catch: java.lang.Exception -> L40
-                com.vkontakte.android.api.board.BoardComment r2 = (com.vkontakte.android.api.board.BoardComment) r2     // Catch: java.lang.Exception -> L40
-                java.lang.String r2 = r2.userPhoto     // Catch: java.lang.Exception -> L40
-                goto L30
-            L40:
-                r2 = move-exception
-            L41:
-                r2 = 0
-                goto L30
-            */
-            throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.fragments.BoardTopicViewFragment.CommentPhotosAdapter.getImageURL(int, int):java.lang.String");
+                int imgindex = 0;
+                for (Attachment att : ((BoardComment) BoardTopicViewFragment.this.comments.get(item)).attachments) {
+                    if (att instanceof ImageAttachment) {
+                        imgindex++;
+                        if (imgindex == image) {
+                            return ((ImageAttachment) att).getImageURL();
+                        }
+                    }
+                }
+            } catch (Exception e) {
+            }
+            return null;
         }
 
         @Override // com.vkontakte.android.ui.imageloader.ListImageLoaderAdapter

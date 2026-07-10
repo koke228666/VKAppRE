@@ -2111,7 +2111,7 @@ public abstract class TwoWayAbsListView extends TwoWayAdapterView<ListAdapter> i
                 Method dump skipped, instruction units count: 1722
                 To view this dump change 'Code comments level' option to 'DEBUG'
             */
-            throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.ui.twowaysgridview.TwoWayAbsListView.VerticalTouchHandler.onTouchEvent(android.view.MotionEvent):boolean");
+            return false;
         }
 
         @Override // com.vkontakte.android.ui.twowaysgridview.TwoWayAbsListView.TouchHandler
@@ -2606,7 +2606,7 @@ public abstract class TwoWayAbsListView extends TwoWayAdapterView<ListAdapter> i
                 Method dump skipped, instruction units count: 1722
                 To view this dump change 'Code comments level' option to 'DEBUG'
             */
-            throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.ui.twowaysgridview.TwoWayAbsListView.HorizontalTouchHandler.onTouchEvent(android.view.MotionEvent):boolean");
+            return false;
         }
 
         @Override // com.vkontakte.android.ui.twowaysgridview.TwoWayAbsListView.TouchHandler

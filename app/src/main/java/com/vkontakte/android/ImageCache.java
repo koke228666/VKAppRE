@@ -8,8 +8,13 @@ import android.os.Looper;
 import android.support.v4.view.MotionEventCompat;
 import com.jakewharton.disklrucache.DiskLruCache;
 import com.squareup.okhttp.Call;
+import com.squareup.okhttp.ConnectionPool;
 import com.squareup.okhttp.OkHttpClient;
+import com.squareup.okhttp.Request;
+import com.squareup.okhttp.Response;
+import com.squareup.okhttp.ResponseBody;
 import com.vkontakte.android.api.APIRequest;
+import com.vkontakte.android.api.APIController;
 import com.vkontakte.android.cache.LruCache;
 import com.vkontakte.android.ui.imageloader.ListImageLoaderWrapper;
 import java.io.DataInputStream;
@@ -21,6 +26,7 @@ import java.lang.ref.PhantomReference;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.Iterator;
+import java.util.concurrent.TimeUnit;
 
 /* JADX INFO: loaded from: classes.dex */
 public class ImageCache {
@@ -134,6 +140,15 @@ public class ImageCache {
                         }
                         ImageCache.diskCacheLock.notifyAll();
                     } catch (Exception e) {
+                        File journal = new File(VKApplication.context.getCacheDir(), "images/journal");
+                        if (journal.exists()) {
+                            journal.delete();
+                        }
+                        try {
+                            ImageCache.diskCache = DiskLruCache.open(new File(VKApplication.context.getCacheDir(), "images"), 1, 1, ImageCache.MAX_CACHE_SIZE_INTERNAL);
+                        } catch (Exception e2) {
+                        }
+                        ImageCache.diskCacheLock.notifyAll();
                     }
                 }
             }
@@ -193,7 +208,7 @@ public class ImageCache {
     public static Bitmap get(String url, RequestWrapper w, ProgressCallback pc, boolean decode) {
         DiskLruCache.Editor editor = null;
         DiskLruCache.Editor editor2 = null;
-        if (url == null) {
+        if (url == null || url.length() == 0) {
             return null;
         }
         String realURL = url.split("\\|")[0];
@@ -272,17 +287,20 @@ public class ImageCache {
                 }
             }
             if (editor == null) {
-                while (true) {
+                int editRetries = 0;
+                while (editRetries < 50) {
                     editor2 = diskCache.edit(fn(realURL));
                     if (editor2 != null) {
                         break;
                     }
                     Thread.sleep(10L);
+                    editRetries++;
                 }
                 if (editor2 != null) {
                     editor2.abort();
+                    return get(url, w, pc, decode);
                 }
-                return get(url, w, pc, decode);
+                return null;
             }
             OutputStream out = editor.newOutputStream(0);
             boolean ok = downloadFile(realURL, w, pc, out);
@@ -402,19 +420,67 @@ public class ImageCache {
         }
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:59:0x00e2 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Removed duplicated region for block: B:63:0x00dd A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Removed duplicated region for block: B:82:? A[SYNTHETIC] */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    public static boolean downloadFile(java.lang.String r16, com.vkontakte.android.ImageCache.RequestWrapper r17, com.vkontakte.android.ImageCache.ProgressCallback r18, java.io.OutputStream r19) {
-        /*
-            Method dump skipped, instruction units count: 240
-            To view this dump change 'Code comments level' option to 'DEBUG'
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.ImageCache.downloadFile(java.lang.String, com.vkontakte.android.ImageCache$RequestWrapper, com.vkontakte.android.ImageCache$ProgressCallback, java.io.OutputStream):boolean");
+    public static boolean downloadFile(String url, RequestWrapper w, ProgressCallback pc, OutputStream out) {
+        if (httpClient == null) {
+            httpClient = new OkHttpClient();
+            httpClient.setConnectTimeout(15, TimeUnit.SECONDS);
+            httpClient.setReadTimeout(15, TimeUnit.SECONDS);
+            httpClient.setWriteTimeout(15, TimeUnit.SECONDS);
+            httpClient.setConnectionPool(new ConnectionPool(20, 180000));
+            httpClient.setCache(null);
+        }
+        InputStream is = null;
+        ResponseBody rb = null;
+        try {
+            Request req = new Request.Builder()
+                    .url(url)
+                    .header("User-Agent", APIController.USER_AGENT)
+                    .build();
+            Call call = httpClient.newCall(req);
+            if (w != null) {
+                w.call = call;
+            }
+            Response resp = call.execute();
+            rb = resp.body();
+            is = rb.byteStream();
+            int len = (int) rb.contentLength();
+            int loaded = 0;
+            byte[] rd = new byte[5120];
+            int l;
+            while ((l = is.read(rd)) > 0) {
+                out.write(rd, 0, l);
+                loaded += l;
+                if (pc != null) {
+                    pc.onProgressChanged(loaded, len);
+                }
+            }
+            if (w != null) {
+                w.call = null;
+            }
+            boolean success = len <= 0 || loaded == len;
+            if (is != null) {
+                try { is.close(); } catch (Exception e) {}
+            }
+            if (rb != null) {
+                try { rb.close(); } catch (Exception e) {}
+            }
+            if (w != null) {
+                w.call = null;
+            }
+            return success;
+        } catch (Throwable e) {
+            Log.w("vk", url, e);
+            if (is != null) {
+                try { is.close(); } catch (Exception ex) {}
+            }
+            if (rb != null) {
+                try { rb.close(); } catch (Exception ex) {}
+            }
+            if (w != null) {
+                w.call = null;
+            }
+            return false;
+        }
     }
 
     public static void clear() {

@@ -14,7 +14,7 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ListAdapter;
 import android.widget.TextView;
-import com.vkontakte.android.photopicker.R;
+import com.vkontakte.android.R;
 import com.vkontakte.android.photopicker.adapter.FiltersAdapter;
 import com.vkontakte.android.photopicker.core.Dp;
 import com.vkontakte.android.photopicker.model.ImageEntry;

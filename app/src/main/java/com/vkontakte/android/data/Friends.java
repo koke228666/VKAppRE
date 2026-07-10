@@ -390,14 +390,12 @@ public class Friends {
                 int uid2 = it3.next().intValue();
                 if (uid2 >= 0) {
                     Iterator<UserProfile> it4 = friends.iterator();
-                    while (true) {
-                        if (it4.hasNext()) {
-                            UserProfile p2 = it4.next();
-                            if (p2.uid == uid2) {
-                                profiles.add(p2);
-                                ids.remove(Integer.valueOf(p2.uid));
-                                break;
-                            }
+                    while (it4.hasNext()) {
+                        UserProfile p2 = it4.next();
+                        if (p2.uid == uid2) {
+                            profiles.add(p2);
+                            ids.remove(Integer.valueOf(p2.uid));
+                            break;
                         }
                     }
                 }

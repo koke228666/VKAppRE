@@ -5,7 +5,7 @@ import android.graphics.Canvas;
 import android.graphics.RectF;
 import android.opengl.GLES20;
 import android.text.TextUtils;
-import com.vkontakte.android.photopicker.R;
+import com.vkontakte.android.R;
 import com.vkontakte.android.photopicker.controller.ImageCache;
 import com.vkontakte.android.photopicker.controller.MainController;
 import com.vkontakte.android.photopicker.core.AppContext;

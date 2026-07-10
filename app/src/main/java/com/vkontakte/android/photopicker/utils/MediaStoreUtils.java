@@ -6,7 +6,7 @@ import android.media.MediaScannerConnection;
 import android.net.Uri;
 import android.os.Environment;
 import android.provider.MediaStore;
-import com.vkontakte.android.photopicker.R;
+import com.vkontakte.android.R;
 import com.vkontakte.android.photopicker.controller.MainController;
 import com.vkontakte.android.photopicker.core.AppContext;
 import com.vkontakte.android.photopicker.core.Logger;

@@ -125,7 +125,7 @@ public class AccountSaveProfileInfo extends APIRequest<AccountSaveProfileInfo.Re
             r4.<init>(r6, r7, r8, r9)     // Catch: java.lang.Exception -> L3f
             goto L2c
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.vkontakte.android.api.account.AccountSaveProfileInfo.parse(org.json.JSONObject):com.vkontakte.android.api.account.AccountSaveProfileInfo$Result");
+        return null;
     }
 
     public static class Result {

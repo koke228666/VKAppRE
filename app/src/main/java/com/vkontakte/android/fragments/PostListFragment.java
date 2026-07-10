@@ -1049,9 +1049,9 @@ public abstract class PostListFragment extends PreloadingListFragment<NewsEntry>
         public void imageLoaded(int _item, int image, Bitmap bitmap) {
             int item;
             View view;
-            if (PostListFragment.this.list != null && (item = _item + PostListFragment.this.list.getHeaderViewsCount()) >= PostListFragment.this.list.getFirstVisiblePosition() && item <= PostListFragment.this.list.getLastVisiblePosition() && (view = PostListFragment.this.list.getChildAt(item - PostListFragment.this.list.getFirstVisiblePosition())) != null) {
+            if (PostListFragment.this.list != null && (item = _item + PostListFragment.this.getPostsOffset() + PostListFragment.this.list.getHeaderViewsCount()) >= PostListFragment.this.list.getFirstVisiblePosition() && item <= PostListFragment.this.list.getLastVisiblePosition() && (view = PostListFragment.this.list.getChildAt(item - PostListFragment.this.list.getFirstVisiblePosition())) != null) {
                 try {
-                    PostListFragment.this.items.get(_item - PostListFragment.this.getPostsOffset()).setImage(image, view, bitmap, false);
+                    PostListFragment.this.items.get(_item).setImage(image, view, bitmap, false);
                 } catch (Exception x) {
                     Log.w("vk", x);
                 }
